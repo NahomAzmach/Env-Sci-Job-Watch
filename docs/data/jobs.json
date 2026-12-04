@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:23:17Z",
+ "updated": "2026-12-04T11:43:31Z",
  "jobs": {
   "6739d3ac62d82ba8": {
    "id": "6739d3ac62d82ba8",
@@ -14,12 +14,12 @@
    "job_type": "",
    "url": "https://www.worldcampus.psu.edu/penn-state-online-geospatial-programs",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "574f3d66c128a7c7": {
    "id": "574f3d66c128a7c7",
    "source": "Conservation Job Board",
-   "title": "Master of Environmental Management – Online Degree",
+   "title": "Environmental Management – Online Masters & Certificate Programs",
    "org": "University of Connecticut",
    "location": "100% Online Study",
    "state": "CA",
@@ -29,7 +29,7 @@
    "job_type": "",
    "url": "https://meem.uconn.edu/",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1e80132c54a367f9": {
    "id": "1e80132c54a367f9",
@@ -52,14 +52,14 @@
    "title": "Advance Your Career in Natural Resources",
    "org": "Virginia Tech",
    "location": "Online & Hybrid",
-   "state": "WA",
+   "state": "CA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://cligs.vt.edu/virginia-tech-master-of-natural-resources.html",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4c705901407f007c": {
    "id": "4c705901407f007c",
@@ -74,7 +74,7 @@
    "job_type": "",
    "url": "https://at.antioch.edu/cjb-mses",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7b6f76217de230c9": {
    "id": "7b6f76217de230c9",
@@ -82,14 +82,14 @@
    "title": "Conservation Biology Master’s Program",
    "org": "Antioch University",
    "location": "100% Online, On-Campus or Low-Residency",
-   "state": "WA",
+   "state": "OR",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://at.antioch.edu/cjb-cbmp",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T16:21:01Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "15bba23edef3e1ed": {
    "id": "15bba23edef3e1ed",
@@ -154,7 +154,7 @@
   "9229a48dc8002d95": {
    "id": "9229a48dc8002d95",
    "source": "Conservation Job Board",
-   "title": "Top-Ranked Sustainability Degrees",
+   "title": "Online Degrees in Sustainability",
    "org": "Penn State World Campus",
    "location": "Online",
    "state": "CA",
@@ -164,7 +164,7 @@
    "job_type": "",
    "url": "https://www.worldcampus.psu.edu/penn-state-online-energy-and-sustainability-studies-portfolio",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T16:21:01Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "015d418ca42d7ca4": {
    "id": "015d418ca42d7ca4",
@@ -194,7 +194,7 @@
    "job_type": "",
    "url": "https://www.pdx.edu/earth-environment-society/certificates-environmental-professional-program",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c0abc0cbfd49e2ac": {
    "id": "c0abc0cbfd49e2ac",
@@ -224,7 +224,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=97282",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "afbfccf8fa5be1b3": {
    "id": "afbfccf8fa5be1b3",
@@ -269,7 +269,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=114976",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7816189c44b9b46d": {
    "id": "7816189c44b9b46d",
@@ -279,12 +279,12 @@
    "location": "Menlo Park, California | remote work allowed",
    "state": "CA",
    "salary": "$75,000 to $110,000 per year",
-   "deadline": "12/01/2026",
-   "posted": "11/04/2026",
+   "deadline": "01/01/2027",
+   "posted": "12/03/2026",
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=115598",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-01T12:26:19Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a30167c9ff528d1c": {
    "id": "a30167c9ff528d1c",
@@ -299,7 +299,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=115890",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ecab0719de1daa6d": {
    "id": "ecab0719de1daa6d",
@@ -314,7 +314,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=115795",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2412f12e8c16f10d": {
    "id": "2412f12e8c16f10d",
@@ -329,7 +329,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=115515",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8bcb3505c2622514": {
    "id": "8bcb3505c2622514",
@@ -344,7 +344,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=103099",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "da27f4ec8fe62f21": {
    "id": "da27f4ec8fe62f21",
@@ -359,7 +359,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=112891",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "fb523689700e2425": {
    "id": "fb523689700e2425",
@@ -374,7 +374,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=113281",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a445bc2e66d0e79e": {
    "id": "a445bc2e66d0e79e",
@@ -419,7 +419,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5161661/division-land-surveyor-land-surveyor-3-ls3",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a3a7d228c084f286": {
    "id": "a3a7d228c084f286",
@@ -464,7 +464,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5240079/fish-and-wildlife-enforcement-officer-2026-01421",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "903ad893d26527e8": {
    "id": "903ad893d26527e8",
@@ -494,7 +494,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5400812/hydrogeologist-4",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d5585fa6d9684a48": {
    "id": "d5585fa6d9684a48",
@@ -509,7 +509,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5161392/professional-land-surveyor-land-surveyor-3-ls3",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a6f58d27e47f033c": {
    "id": "a6f58d27e47f033c",
@@ -524,7 +524,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5341912/science-and-engineering-unit-supervisor-environmental-engineer-5",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9f62cd1863f2f2f4": {
    "id": "9f62cd1863f2f2f4",
@@ -554,7 +554,7 @@
    "job_type": "Volunteer",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5324395/wdfw-volunteer-opportunities-2026-03627",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "01200e010e337c5c": {
    "id": "01200e010e337c5c",
@@ -564,12 +564,12 @@
    "location": "Multiple Locations - Central Washington, WA",
    "state": "WA",
    "salary": "$27.97 - $34.07 Hourly",
-   "deadline": "Closes in 4 weeks",
-   "posted": "Posted 2 days ago",
+   "deadline": "Closes in 3 weeks",
+   "posted": "Posted 3 days ago",
    "job_type": "Full Time - Non-Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5451436/winter-highway-maintenance-worker-2-bullfrog-camp-mason-easton-ellensburg-h",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bbda6ceff1b863a5": {
    "id": "bbda6ceff1b863a5",
@@ -629,7 +629,7 @@
    "job_type": "Full Time - Non-Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5459295/winter-traffic-safety-systems-operator-1",
    "first_seen": "2026-08-25T00:26:44Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f79265baf7bc0c27": {
    "id": "f79265baf7bc0c27",
@@ -649,7 +649,7 @@
   "e1dc6a345a8e67f3": {
    "id": "e1dc6a345a8e67f3",
    "source": "Conservation Job Board",
-   "title": "Master's in Biodiversity Conservation and Management - Online",
+   "title": "Biodiversity Conservation and Management - Online",
    "org": "University of Wisconsin-Green Bay",
    "location": "100% Online",
    "state": "CA",
@@ -659,7 +659,7 @@
    "job_type": "",
    "url": "https://uwex.wisconsin.edu/biodiversity-conservation-and-management/request-info/get-bcm-guide/",
    "first_seen": "2026-08-26T00:27:58Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "dded2c26c58b74a1": {
    "id": "dded2c26c58b74a1",
@@ -689,7 +689,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=117941",
    "first_seen": "2026-08-27T23:39:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "71fafaa50ac7202f": {
    "id": "71fafaa50ac7202f",
@@ -704,7 +704,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5462374/resource-conservation-and-recovery-act-closure-specialist-environmental-speciali",
    "first_seen": "2026-09-01T17:40:33Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a40d161b354e7198": {
    "id": "a40d161b354e7198",
@@ -856,21 +856,6 @@
    "first_seen": "2026-09-15T17:59:55Z",
    "last_seen": "2026-11-09T03:07:29Z"
   },
-  "04aaeaac841c0b81": {
-   "id": "04aaeaac841c0b81",
-   "source": "WA State Gov Jobs",
-   "title": "Winter Highway Maintenance Worker 2 | Bingen & Goldendale",
-   "org": "Dept. of Transportation",
-   "location": "Klickitat County – Goldendale, WA",
-   "state": "WA",
-   "salary": "$27.97 - $34.07 Hourly",
-   "deadline": "Closes in 4 hours",
-   "posted": "Posted 2 weeks ago",
-   "job_type": "Full Time - Non-Permanent",
-   "url": "https://www.governmentjobs.com/careers/washington/jobs/5483866/winter-highway-maintenance-worker-2-bingen-goldendale",
-   "first_seen": "2026-09-16T01:49:14Z",
-   "last_seen": "2026-11-04T03:26:19Z"
-  },
   "f9e1160801467e30": {
    "id": "f9e1160801467e30",
    "source": "TAMU Job Board",
@@ -914,7 +899,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=118854",
    "first_seen": "2026-09-17T01:53:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7bafd40461c43694": {
    "id": "7bafd40461c43694",
@@ -989,7 +974,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=118905",
    "first_seen": "2026-09-19T01:44:58Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4106b990e277f1ae": {
    "id": "4106b990e277f1ae",
@@ -1139,7 +1124,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5494558/lead-water-quality-engineer-environmental-engineer-5",
    "first_seen": "2026-09-25T02:00:56Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6774dba7fa9c29d6": {
    "id": "6774dba7fa9c29d6",
@@ -1184,7 +1169,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119072",
    "first_seen": "2026-09-26T02:06:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "abe3e7b3dd0e362e": {
    "id": "abe3e7b3dd0e362e",
@@ -1214,7 +1199,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5486554/padilla-bay-aquarist-program-specialist-2",
    "first_seen": "2026-09-26T02:06:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "37023401eb93fac1": {
    "id": "37023401eb93fac1",
@@ -1259,7 +1244,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5490104/agency-rulemaking-lead-and-governmental-policy-analyst-environmental-planner-5",
    "first_seen": "2026-09-28T20:24:44Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f686e672e75b89fd": {
    "id": "f686e672e75b89fd",
@@ -1304,7 +1289,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119094",
    "first_seen": "2026-09-29T19:10:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "616032807f0f6712": {
    "id": "616032807f0f6712",
@@ -1349,7 +1334,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119095",
    "first_seen": "2026-09-29T19:10:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "423bebf9b87c8e66": {
    "id": "423bebf9b87c8e66",
@@ -1364,7 +1349,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119122",
    "first_seen": "2026-09-29T19:10:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5ccc144807de0348": {
    "id": "5ccc144807de0348",
@@ -1424,7 +1409,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119188",
    "first_seen": "2026-10-02T02:39:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "de47e5c522048c4e": {
    "id": "de47e5c522048c4e",
@@ -1495,11 +1480,11 @@
    "state": "CA",
    "salary": "$75,000 - $130,000 per year",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-associate-or-senior-biologistregulatory-specialist-folsom-california/3844177446",
    "first_seen": "2026-10-05T21:23:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "04fdf6060b15d664": {
    "id": "04fdf6060b15d664",
@@ -1529,7 +1514,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5503467/financial-systems-business-unit-senior-advisor-management-analyst-5-internal-o",
    "first_seen": "2026-10-05T21:23:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a49356244a64e63e": {
    "id": "a49356244a64e63e",
@@ -1540,11 +1525,11 @@
    "state": "CA",
    "salary": "$118.32 - $123.32 per day",
    "deadline": "",
-   "posted": "23 days ago",
+   "posted": "24 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-program-instructor-portola-california/6651825507",
    "first_seen": "2026-10-06T19:20:06Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ddc07effc221bc94": {
    "id": "ddc07effc221bc94",
@@ -1584,12 +1569,12 @@
    "location": "Chelan County – Wenatchee, WA",
    "state": "WA",
    "salary": "$66,072.00 - $98,064.00 Annually",
-   "deadline": "Closes in 3 days",
+   "deadline": "Closes in 2 days",
    "posted": "Posted more than 30 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5507124/transportation-engineer-2-in-training-multiple-positions",
    "first_seen": "2026-10-07T19:46:57Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "799a5babee4fb8c8": {
    "id": "799a5babee4fb8c8",
@@ -1604,7 +1589,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119353",
    "first_seen": "2026-10-08T03:05:38Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "78124dad42c1b37d": {
    "id": "78124dad42c1b37d",
@@ -1634,7 +1619,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5504365/facility-engineer-environmental-engineer-3",
    "first_seen": "2026-10-08T03:05:38Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6d29ca7fc397751a": {
    "id": "6d29ca7fc397751a",
@@ -1844,7 +1829,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119386",
    "first_seen": "2026-10-10T02:51:12Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "06ed56ba77585345": {
    "id": "06ed56ba77585345",
@@ -1859,7 +1844,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119404",
    "first_seen": "2026-10-10T02:51:12Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "21ab5b17295d06b5": {
    "id": "21ab5b17295d06b5",
@@ -1874,7 +1859,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=118098",
    "first_seen": "2026-10-10T02:51:12Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "21311da8774ff5e8": {
    "id": "21311da8774ff5e8",
@@ -1889,7 +1874,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119394",
    "first_seen": "2026-10-10T02:51:12Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "57370fd55165e713": {
    "id": "57370fd55165e713",
@@ -1964,7 +1949,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119415",
    "first_seen": "2026-10-12T21:59:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "91ffd5ae13a8bbc4": {
    "id": "91ffd5ae13a8bbc4",
@@ -2249,7 +2234,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119486",
    "first_seen": "2026-10-15T01:57:12Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d9ae843205235281": {
    "id": "d9ae843205235281",
@@ -2324,7 +2309,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5516025/salish-unit-crew-superintendent-wildland-fire-management-specialist-wfmspec",
    "first_seen": "2026-10-15T01:57:12Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "16ad458dc2cb4c3d": {
    "id": "16ad458dc2cb4c3d",
@@ -2425,11 +2410,11 @@
    "state": "CA",
    "salary": "$82,000 - $105,000 per year",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-regional-construction-supervisor-ojai-california/1229465706",
    "first_seen": "2026-10-16T17:50:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3ac66b62e69295ca": {
    "id": "3ac66b62e69295ca",
@@ -2440,11 +2425,11 @@
    "state": "CA",
    "salary": "$73,500 - $90,000 per year",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-landscape-designer-sonoma-california/6001452466",
    "first_seen": "2026-10-16T17:50:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5bb1cc6a0a6ae3a1": {
    "id": "5bb1cc6a0a6ae3a1",
@@ -2455,11 +2440,11 @@
    "state": "CA",
    "salary": "$25 - $35 per hour",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-field-specialist-iii-groveland-california/1853417950",
    "first_seen": "2026-10-16T17:50:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c14964b2188ee4de": {
    "id": "c14964b2188ee4de",
@@ -2490,36 +2475,6 @@
    "url": "https://www.conservationjobboard.com/job-listing-canvass-director-oakland-california/5215538271",
    "first_seen": "2026-10-19T19:41:50Z",
    "last_seen": "2026-11-14T03:40:40Z"
-  },
-  "e09f7aca5e97e704": {
-   "id": "e09f7aca5e97e704",
-   "source": "Conservation Job Board",
-   "title": "Sierra Nevada Yellow-Legged Frog Project Manager",
-   "org": "Plumas Audubon Society",
-   "location": "Quincy, CA",
-   "state": "CA",
-   "salary": "$25 - $30 per hour",
-   "deadline": "",
-   "posted": "15 days ago",
-   "job_type": "Permanent",
-   "url": "https://www.conservationjobboard.com/job-listing-sierra-nevada-yellow-legged-frog-project-manager-quincy-california/7452067962",
-   "first_seen": "2026-10-19T19:41:50Z",
-   "last_seen": "2026-11-04T03:26:19Z"
-  },
-  "8748ed93d40fe079": {
-   "id": "8748ed93d40fe079",
-   "source": "Conservation Job Board",
-   "title": "Trails Technician",
-   "org": "Laguna Canyon Foundation",
-   "location": "Laguna Beach, CA",
-   "state": "CA",
-   "salary": "$21 - $22 per hour",
-   "deadline": "",
-   "posted": "15 days ago",
-   "job_type": "Temporary",
-   "url": "https://www.conservationjobboard.com/job-listing-trails-technician-laguna-beach-california/7577254832",
-   "first_seen": "2026-10-19T19:41:50Z",
-   "last_seen": "2026-11-04T03:26:19Z"
   },
   "1c6521350096547c": {
    "id": "1c6521350096547c",
@@ -2579,7 +2534,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5512669/program-budget-manager-wms-band-2",
    "first_seen": "2026-10-19T19:41:50Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "41311a098a9be4bb": {
    "id": "41311a098a9be4bb",
@@ -2594,7 +2549,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5518966/hazardous-waste-compliance-team-lead-environmental-specialist-5",
    "first_seen": "2026-10-20T02:13:18Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b2d6389ca4a28224": {
    "id": "b2d6389ca4a28224",
@@ -2610,21 +2565,6 @@
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5521752/it-system-administrator-senior-specialist",
    "first_seen": "2026-10-20T02:13:18Z",
    "last_seen": "2026-11-05T03:49:06Z"
-  },
-  "aaa622dac6ae1798": {
-   "id": "aaa622dac6ae1798",
-   "source": "WA State Gov Jobs",
-   "title": "Transportation Engineer 2 - Washington State Ferries",
-   "org": "Dept. of Transportation",
-   "location": "King County - Seattle – Belltown, WA",
-   "state": "WA",
-   "salary": "$76,545.00 - $102,967.00 Annually",
-   "deadline": "Closes in 4 hours",
-   "posted": "Posted 2 weeks ago",
-   "job_type": "Remote: Flexible/Hybrid",
-   "url": "https://www.governmentjobs.com/careers/washington/jobs/5521892/transportation-engineer-2-washington-state-ferries",
-   "first_seen": "2026-10-20T02:13:18Z",
-   "last_seen": "2026-11-04T03:26:19Z"
   },
   "e17bc319cc7335e4": {
    "id": "e17bc319cc7335e4",
@@ -2710,11 +2650,11 @@
    "state": "CA",
    "salary": "$71,491 - $85,736 per year",
    "deadline": "",
-   "posted": "24 days ago",
+   "posted": "25 days ago",
    "job_type": "Faculty / Postdoc",
    "url": "https://www.conservationjobboard.com/job-listing-postdoctoral-researcher-in-wildlife-ecology-at-the-wildland-urban-interface-santa-barbara-california/8428936013",
    "first_seen": "2026-10-20T18:22:45Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "20cdd8eddcd0be2d": {
    "id": "20cdd8eddcd0be2d",
@@ -2804,7 +2744,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119590",
    "first_seen": "2026-10-21T02:07:03Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "78d8886fe44b1faa": {
    "id": "78d8886fe44b1faa",
@@ -2820,21 +2760,6 @@
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119553",
    "first_seen": "2026-10-21T02:07:03Z",
    "last_seen": "2026-12-01T12:26:19Z"
-  },
-  "5f4d70c74cd3d2bb": {
-   "id": "5f4d70c74cd3d2bb",
-   "source": "WA State Gov Jobs",
-   "title": "Pump Specialist - Maintenance Mechanic 3 - 2 Positions - Permanent - 2026-08821",
-   "org": "Dept. of Fish and Wildlife",
-   "location": "Thurston County – Lacey, WA",
-   "state": "WA",
-   "salary": "$5,506.00 - $6,384.00 Monthly",
-   "deadline": "Closes in 4 hours",
-   "posted": "Posted 2 weeks ago",
-   "job_type": "Full Time - Permanent",
-   "url": "https://www.governmentjobs.com/careers/washington/jobs/5522752/pump-specialist-maintenance-mechanic-3-2-positions-permanent-2026-08821",
-   "first_seen": "2026-10-21T02:07:03Z",
-   "last_seen": "2026-11-04T03:26:19Z"
   },
   "7e9187143b7717e7": {
    "id": "7e9187143b7717e7",
@@ -2984,7 +2909,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119637",
    "first_seen": "2026-10-22T02:01:03Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e2877cd4de536776": {
    "id": "e2877cd4de536776",
@@ -3014,7 +2939,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119631",
    "first_seen": "2026-10-22T02:01:03Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "dbffb23c6dcd4a41": {
    "id": "dbffb23c6dcd4a41",
@@ -3149,7 +3074,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5525771/chemist-3",
    "first_seen": "2026-10-22T18:22:52Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6f0a576b5310c2b2": {
    "id": "6f0a576b5310c2b2",
@@ -3314,7 +3239,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119691",
    "first_seen": "2026-10-24T02:04:14Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f70cb7d6d3c00626": {
    "id": "f70cb7d6d3c00626",
@@ -3404,7 +3329,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119680",
    "first_seen": "2026-10-24T02:04:14Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c613745b0e42473f": {
    "id": "c613745b0e42473f",
@@ -3434,7 +3359,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5519757/budget-analyst-budget-analyst-4",
    "first_seen": "2026-10-24T02:04:14Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b83e2a0ae6d04380": {
    "id": "b83e2a0ae6d04380",
@@ -3706,21 +3631,6 @@
    "first_seen": "2026-10-27T19:15:45Z",
    "last_seen": "2026-11-18T04:46:39Z"
   },
-  "7bf97c2ff54eba9b": {
-   "id": "7bf97c2ff54eba9b",
-   "source": "WA State Gov Jobs",
-   "title": "Seasonal Bareroot Lead, Forest Nursery Lead",
-   "org": "Dept. of Natural Resources",
-   "location": "Thurston County – Tumwater, WA",
-   "state": "WA",
-   "salary": "$39,924.00 - $52,872.00 Annually",
-   "deadline": "Closes in 4 hours",
-   "posted": "Posted 1 week ago",
-   "job_type": "Seasonal",
-   "url": "https://www.governmentjobs.com/careers/washington/jobs/5528932/seasonal-bareroot-lead-forest-nursery-lead",
-   "first_seen": "2026-10-27T19:15:45Z",
-   "last_seen": "2026-11-04T03:26:19Z"
-  },
   "1a517e66543e1277": {
    "id": "1a517e66543e1277",
    "source": "TAMU Job Board",
@@ -3794,7 +3704,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119773",
    "first_seen": "2026-10-28T02:39:45Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8ed81b949136d795": {
    "id": "8ed81b949136d795",
@@ -3824,7 +3734,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5528622/eastern-washington-response-supervisor-wms-band-1",
    "first_seen": "2026-10-28T02:39:45Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9464a0f02d757d2c": {
    "id": "9464a0f02d757d2c",
@@ -3961,21 +3871,6 @@
    "first_seen": "2026-10-28T19:22:15Z",
    "last_seen": "2026-11-06T03:46:17Z"
   },
-  "8165d0ee9cbf0056": {
-   "id": "8165d0ee9cbf0056",
-   "source": "Conservation Job Board",
-   "title": "Seasonal Bareroot Lead, Forest Nursery Lead",
-   "org": "Washington State Department of Natural Resources",
-   "location": "Olympia, WA",
-   "state": "WA",
-   "salary": "$3,327 - $4,406 per month",
-   "deadline": "",
-   "posted": "6 days ago",
-   "job_type": "Temporary",
-   "url": "https://www.conservationjobboard.com/job-listing-seasonal-bareroot-lead-forest-nursery-lead-olympia-washington/9137048120",
-   "first_seen": "2026-10-28T19:22:15Z",
-   "last_seen": "2026-11-04T03:26:19Z"
-  },
   "403ff1f5eeb82bb0": {
    "id": "403ff1f5eeb82bb0",
    "source": "Conservation Job Board",
@@ -4094,7 +3989,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5436095/climate-policy-cap-and-invest-electricity-clean-energy-siting-specialist-enviro",
    "first_seen": "2026-10-28T19:22:15Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d3aa84a65b6b4495": {
    "id": "d3aa84a65b6b4495",
@@ -4124,7 +4019,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5532644/field-operations-supervisor-te4",
    "first_seen": "2026-10-28T19:22:15Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "683affddb014d8aa": {
    "id": "683affddb014d8aa",
@@ -4259,7 +4154,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119794",
    "first_seen": "2026-10-29T02:58:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7d1377d9bd4c8388": {
    "id": "7d1377d9bd4c8388",
@@ -4274,7 +4169,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119792",
    "first_seen": "2026-10-29T02:58:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d74cfb4a3a666b00": {
    "id": "d74cfb4a3a666b00",
@@ -4349,7 +4244,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5531129/swro-response-supervisor-wms-band-1",
    "first_seen": "2026-10-29T02:58:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "948a7e64b591b716": {
    "id": "948a7e64b591b716",
@@ -4604,7 +4499,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119822",
    "first_seen": "2026-10-30T03:03:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6a322c67bbb3382b": {
    "id": "6a322c67bbb3382b",
@@ -4874,7 +4769,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119854",
    "first_seen": "2026-10-30T19:01:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "21ce31ef8bccc7bb": {
    "id": "21ce31ef8bccc7bb",
@@ -4949,7 +4844,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=110041",
    "first_seen": "2026-10-31T02:50:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "96e91d6ecc400df7": {
    "id": "96e91d6ecc400df7",
@@ -5339,7 +5234,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119757",
    "first_seen": "2026-11-03T04:08:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "71811cc2ad1e2d75": {
    "id": "71811cc2ad1e2d75",
@@ -5369,7 +5264,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119888",
    "first_seen": "2026-11-03T04:08:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "38698993a8e1d892": {
    "id": "38698993a8e1d892",
@@ -5384,7 +5279,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119890",
    "first_seen": "2026-11-03T04:08:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7bbb943306562d94": {
    "id": "7bbb943306562d94",
@@ -5669,7 +5564,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119908",
    "first_seen": "2026-11-03T20:26:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d003e3959dcc6555": {
    "id": "d003e3959dcc6555",
@@ -5684,7 +5579,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119909",
    "first_seen": "2026-11-03T20:26:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "de3100396071af4a": {
    "id": "de3100396071af4a",
@@ -5699,7 +5594,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119910",
    "first_seen": "2026-11-03T20:26:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "28571d75da0eb575": {
    "id": "28571d75da0eb575",
@@ -5714,7 +5609,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119911",
    "first_seen": "2026-11-03T20:26:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "25ba0babf71cc8b6": {
    "id": "25ba0babf71cc8b6",
@@ -5785,11 +5680,11 @@
    "state": "WA",
    "salary": "$110,000 - $130,000 per year",
    "deadline": "",
-   "posted": "29 days ago",
+   "posted": "30 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-managing-director-of-advancement-friday-harbor-washington/3925946335",
    "first_seen": "2026-11-04T20:41:21Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "098a849538429724": {
    "id": "098a849538429724",
@@ -5860,11 +5755,11 @@
    "state": "CA",
    "salary": "$34 - $36 per hour",
    "deadline": "",
-   "posted": "29 days ago",
+   "posted": "30 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-restoration-projects-manager-morro-bay-california/5475312990",
    "first_seen": "2026-11-04T20:41:21Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e17cfc50f12d1ef2": {
    "id": "e17cfc50f12d1ef2",
@@ -5939,7 +5834,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119941",
    "first_seen": "2026-11-05T03:49:06Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e1eb5d0ced27e7b2": {
    "id": "e1eb5d0ced27e7b2",
@@ -5954,7 +5849,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119964",
    "first_seen": "2026-11-05T03:49:06Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "eb184fb58b87cb2c": {
    "id": "eb184fb58b87cb2c",
@@ -5984,7 +5879,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119944",
    "first_seen": "2026-11-05T03:49:06Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1a66768e8be4f23c": {
    "id": "1a66768e8be4f23c",
@@ -6010,11 +5905,11 @@
    "state": "WA",
    "salary": "$88,788.00 - $119,460.00 Annually",
    "deadline": "Continuous",
-   "posted": "Posted 4 weeks ago",
+   "posted": "Posted more than 30 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5520225/senior-regulatory-toxicologist-toxicologist-3",
    "first_seen": "2026-11-05T03:49:06Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "62da3560b1c155f8": {
    "id": "62da3560b1c155f8",
@@ -6265,11 +6160,11 @@
    "state": "CA",
    "salary": "$1,000 per week",
    "deadline": "",
-   "posted": "28 days ago",
+   "posted": "29 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-usfs-wildland-fire-academy-fuels-team-leader-multiple-california/9914091487",
    "first_seen": "2026-11-05T20:57:00Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "71b248f0e0374a1c": {
    "id": "71b248f0e0374a1c",
@@ -6299,7 +6194,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119972",
    "first_seen": "2026-11-06T03:46:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3a151fd6d89dfdd7": {
    "id": "3a151fd6d89dfdd7",
@@ -6314,7 +6209,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=119971",
    "first_seen": "2026-11-06T03:46:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0f2eb1bc5eb514da": {
    "id": "0f2eb1bc5eb514da",
@@ -6404,7 +6299,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5540771/staff-scientist-natural-resource-scientist-2",
    "first_seen": "2026-11-06T03:46:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ba6ba9f75d2321f3": {
    "id": "ba6ba9f75d2321f3",
@@ -6460,11 +6355,11 @@
    "state": "CA",
    "salary": "$21 - $23 per hour",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-conifer-nursery-intern-conifer-nursery--seed-center-grenada-california/3601434251",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a73a1a612da638b3": {
    "id": "a73a1a612da638b3",
@@ -6490,11 +6385,11 @@
    "state": "CA",
    "salary": "$21 - $23 per hour",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-intern-multiple-districts-anderson-california/3462781607",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a593fbbce1e8d049": {
    "id": "a593fbbce1e8d049",
@@ -6505,11 +6400,11 @@
    "state": "CA",
    "salary": "$21 - $23 per hour",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-procurement-intern-quincy-california/5349919776",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5a55890776fe6206": {
    "id": "5a55890776fe6206",
@@ -6520,11 +6415,11 @@
    "state": "CA",
    "salary": "$21 - $23 per hour",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-reforestation-intern-weaverville-district-weaverville-california/7172890860",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "88f8138b95d4982d": {
    "id": "88f8138b95d4982d",
@@ -6535,11 +6430,11 @@
    "state": "CA",
    "salary": "$21 - $23 per hour",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-research-intern-forestry-anderson-california/4548425817",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8e0733c0f8583c8f": {
    "id": "8e0733c0f8583c8f",
@@ -6610,11 +6505,11 @@
    "state": "CA",
    "salary": "$21 - $23 per hour",
    "deadline": "",
-   "posted": "27 days ago",
+   "posted": "28 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-intern-anderson-weaverville-or-westwood-anderson-california/7044586480",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1b05f22081074b58": {
    "id": "1b05f22081074b58",
@@ -6622,14 +6517,14 @@
    "title": "Master's Degree in Environmental Education and Science Communication",
    "org": "University of Idaho",
    "location": "McCall, ID",
-   "state": "OR",
+   "state": "CA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://www.uidaho.edu/academics/degree-finder/natural-resources-environmental-ed-sci-communication-mnr",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d242f54d95f94aeb": {
    "id": "d242f54d95f94aeb",
@@ -6730,11 +6625,11 @@
    "state": "CA",
    "salary": "$130,000 - $170,000 per year",
    "deadline": "",
-   "posted": "24 days ago",
+   "posted": "25 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-principal-biologist-sacramento-california/6410925182",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "76f0ac25cee888a5": {
    "id": "76f0ac25cee888a5",
@@ -6745,11 +6640,11 @@
    "state": "CA",
    "salary": "$75,000 per year",
    "deadline": "",
-   "posted": "24 days ago",
+   "posted": "25 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-southern-sierra-project-coordinator-fresno-california/8635192447",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "aed2db2d8267ed8c": {
    "id": "aed2db2d8267ed8c",
@@ -6790,11 +6685,11 @@
    "state": "CA",
    "salary": "The target annual compensation range for this position is $40,000 - $44,450 and depends on location, education and experience.",
    "deadline": "",
-   "posted": "24 days ago",
+   "posted": "25 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-field-organizer-san-francisco-california/1269112712",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "95be47394c0e162a": {
    "id": "95be47394c0e162a",
@@ -6824,7 +6719,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120060",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7870f5addf078a51": {
    "id": "7870f5addf078a51",
@@ -6839,7 +6734,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5527889/dangerous-waste-compliance-inspector-enforcement-specialist-environmental-specia",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c1dfb6a9d9f70433": {
    "id": "c1dfb6a9d9f70433",
@@ -6864,12 +6759,12 @@
    "location": "Clark County – Vancouver, WA",
    "state": "WA",
    "salary": "$58,392.00 - $71,136.00 Annually",
-   "deadline": "Closes in 3 days",
+   "deadline": "Closes in 2 days",
    "posted": "Posted 3 weeks ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5544656/highway-maintenance-worker-2-multiple-positions",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2ac3c56ba6b6f8a8": {
    "id": "2ac3c56ba6b6f8a8",
@@ -6914,7 +6809,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5541164/industrial-section-engineer-environmental-engineer-1-two-positions",
    "first_seen": "2026-11-09T23:18:13Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e70e72fbe22c348e": {
    "id": "e70e72fbe22c348e",
@@ -7034,7 +6929,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5539047/flood-risk-reduction-coordinator-environmental-planner-4",
    "first_seen": "2026-11-10T04:51:06Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f45738a86f0ee7a6": {
    "id": "f45738a86f0ee7a6",
@@ -7075,11 +6970,11 @@
    "state": "OR",
    "salary": "$80,000 - $115,000 per year",
    "deadline": "",
-   "posted": "23 days ago",
+   "posted": "24 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-staff-attorney---wild-places-program-portland-oregon/6304964088",
    "first_seen": "2026-11-10T20:43:30Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a6b1a25952601475": {
    "id": "a6b1a25952601475",
@@ -7135,11 +7030,11 @@
    "state": "CA",
    "salary": "The target annual compensation for this entry-level position is $40,000 in the first year.",
    "deadline": "",
-   "posted": "23 days ago",
+   "posted": "24 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environment-california-campaign-associate-oakland-california/2123295258",
    "first_seen": "2026-11-10T20:43:30Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b91119ba62910ea0": {
    "id": "b91119ba62910ea0",
@@ -7195,11 +7090,11 @@
    "state": "CA",
    "salary": "The target annual compensation range for this position is $40,000 - $44,450 and depends on location, education and experience.",
    "deadline": "",
-   "posted": "23 days ago",
+   "posted": "24 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-field-organizer-los-angeles-california/1372572972",
    "first_seen": "2026-11-10T20:43:30Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bf3a8185fde321ad": {
    "id": "bf3a8185fde321ad",
@@ -7214,7 +7109,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120016",
    "first_seen": "2026-11-10T20:43:30Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "39d7f817dad461cf": {
    "id": "39d7f817dad461cf",
@@ -7344,12 +7239,12 @@
    "location": "Stevens County – Colville, WA",
    "state": "WA",
    "salary": "$127,524.00 - $148,752.00 Annually",
-   "deadline": "Closes in 1 week",
+   "deadline": "Closes in 6 days",
    "posted": "Posted 3 weeks ago",
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5546624/northeast-region-manager-exempt",
    "first_seen": "2026-11-11T03:15:24Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "cf917dba5bd4e6de": {
    "id": "cf917dba5bd4e6de",
@@ -7364,7 +7259,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5537658/toxics-cleanup-unit-supervisor-senior-hydrogeologist-hydrogeologist-4",
    "first_seen": "2026-11-11T03:15:24Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3cfab27cb07ed383": {
    "id": "3cfab27cb07ed383",
@@ -7405,11 +7300,11 @@
    "state": "OR",
    "salary": "The target annual compensation for this entry-level position is $40,000 in the first year.",
    "deadline": "",
-   "posted": "22 days ago",
+   "posted": "23 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-oregon-conservation-campaign-associate-portland-oregon/5005533827",
    "first_seen": "2026-11-11T21:05:44Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c19f853d3c0c6c3d": {
    "id": "c19f853d3c0c6c3d",
@@ -7555,11 +7450,11 @@
    "state": "CA",
    "salary": "$775 per week",
    "deadline": "",
-   "posted": "22 days ago",
+   "posted": "23 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-restoration-team-member-cedarville-california/5519463580",
    "first_seen": "2026-11-11T21:05:44Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3980ab109c70348a": {
    "id": "3980ab109c70348a",
@@ -7600,11 +7495,11 @@
    "state": "CA",
    "salary": "$875 per week",
    "deadline": "",
-   "posted": "22 days ago",
+   "posted": "23 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-restoration-team-lead-member-cedarville-california/9048730269",
    "first_seen": "2026-11-11T21:05:44Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3093e208ec092bba": {
    "id": "3093e208ec092bba",
@@ -7630,11 +7525,11 @@
    "state": "OR",
    "salary": "$65,000 - $110,000 per year",
    "deadline": "",
-   "posted": "21 days ago",
+   "posted": "22 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-district-forester-roseburg-forestry-district-roseburg-oregon/9419594774",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a5656234832fdf20": {
    "id": "a5656234832fdf20",
@@ -7645,11 +7540,11 @@
    "state": "CA",
    "salary": "$105 per day",
    "deadline": "",
-   "posted": "21 days ago",
+   "posted": "22 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-education-instructor-catalina-island-california/8843787020",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7e7184686c16e6d8": {
    "id": "7e7184686c16e6d8",
@@ -7769,7 +7664,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120063",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a681ce932cc75ea0": {
    "id": "a681ce932cc75ea0",
@@ -7814,7 +7709,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120082",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4641822f97d7cf22": {
    "id": "4641822f97d7cf22",
@@ -7829,7 +7724,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120064",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e293816b7c5e362b": {
    "id": "e293816b7c5e362b",
@@ -7844,7 +7739,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120065",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8884051468b72915": {
    "id": "8884051468b72915",
@@ -7975,11 +7870,11 @@
    "state": "OR",
    "salary": "$910 - $975 per week",
    "deadline": "",
-   "posted": "20 days ago",
+   "posted": "21 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-spring-and-summer-young-adult-conservation-camping-crew-lead-eugene-oregon/8046950066",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "09d231ef7180edfb": {
    "id": "09d231ef7180edfb",
@@ -8065,11 +7960,11 @@
    "state": "CA",
    "salary": "$23 - $26 per hour",
    "deadline": "",
-   "posted": "20 days ago",
+   "posted": "21 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-botanist-aide-anderson-california/1962948582",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b1c36ac880a65fc0": {
    "id": "b1c36ac880a65fc0",
@@ -8095,11 +7990,11 @@
    "state": "CA",
    "salary": "$23 - $26 per hour",
    "deadline": "",
-   "posted": "20 days ago",
+   "posted": "21 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-aide---seasonal-anderson-california/6663211324",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6d565601bc5aabe2": {
    "id": "6d565601bc5aabe2",
@@ -8114,7 +8009,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120141",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5502ece40f28d952": {
    "id": "5502ece40f28d952",
@@ -8129,7 +8024,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120129",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4472c4a441ccf635": {
    "id": "4472c4a441ccf635",
@@ -8144,7 +8039,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120131",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "30511e06a75861fb": {
    "id": "30511e06a75861fb",
@@ -8174,7 +8069,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120032",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c845a18dabe68eb0": {
    "id": "c845a18dabe68eb0",
@@ -8189,7 +8084,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120033",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ea0b6a84eb570b1c": {
    "id": "ea0b6a84eb570b1c",
@@ -8204,7 +8099,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120034",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2783ef1ce4b07455": {
    "id": "2783ef1ce4b07455",
@@ -8219,7 +8114,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120035",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c93c3b4c6b405dcd": {
    "id": "c93c3b4c6b405dcd",
@@ -8234,7 +8129,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120037",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "05b783bb65849f49": {
    "id": "05b783bb65849f49",
@@ -8249,7 +8144,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120036",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "94d0f7b14ae173e2": {
    "id": "94d0f7b14ae173e2",
@@ -8279,7 +8174,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120153",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6625fe17c2fedf1c": {
    "id": "6625fe17c2fedf1c",
@@ -8294,7 +8189,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120154",
    "first_seen": "2026-11-14T03:40:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f585c0516dec219d": {
    "id": "f585c0516dec219d",
@@ -8335,11 +8230,11 @@
    "state": "WA",
    "salary": "$25.50 - $26.50 per hour",
    "deadline": "",
-   "posted": "17 days ago",
+   "posted": "18 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---north-puget-sound-trafton-washington/8125370192",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4ef63603555b4ae7": {
    "id": "4ef63603555b4ae7",
@@ -8350,11 +8245,11 @@
    "state": "WA",
    "salary": "$22 - $35 per hour",
    "deadline": "",
-   "posted": "17 days ago",
+   "posted": "18 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-fire--fuels-crew---crewmember-i-ii--iii-husum-washington/8726288033",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1c72ecfdabe9fabd": {
    "id": "1c72ecfdabe9fabd",
@@ -8380,11 +8275,11 @@
    "state": "OR",
    "salary": "The starting compensation range for someone with 2-5 years of relevant professional experience is $41,750-$46,000.",
    "deadline": "",
-   "posted": "17 days ago",
+   "posted": "18 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-end-food-waste-campaign-director-portland-oregon/5787298733",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1ab1d15aa629e22d": {
    "id": "1ab1d15aa629e22d",
@@ -8485,11 +8380,11 @@
    "state": "CA",
    "salary": "The target annual compensation for this position is $40,000-$53,750, depending on position and location.",
    "deadline": "",
-   "posted": "17 days ago",
+   "posted": "18 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-canvass-field-manager-santa-cruz-california/4195333950",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7aae67dc9b82ba5b": {
    "id": "7aae67dc9b82ba5b",
@@ -8504,7 +8399,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120163",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9b2f7568dd9d66d6": {
    "id": "9b2f7568dd9d66d6",
@@ -8534,7 +8429,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120167",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7b3e95cf4235ba5b": {
    "id": "7b3e95cf4235ba5b",
@@ -8549,7 +8444,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120194",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9f5907dddb24a460": {
    "id": "9f5907dddb24a460",
@@ -8579,7 +8474,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547286/2027-northeast-region-initial-attack-20-person-handcrews",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a97601dadec8c330": {
    "id": "a97601dadec8c330",
@@ -8594,7 +8489,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547288/2027-northeast-region-summer-wildland-firefighter",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b15b2d2e63342e97": {
    "id": "b15b2d2e63342e97",
@@ -8609,7 +8504,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547297/2027-northwest-region-fire-suppression-module",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a0ef07673f6d998f": {
    "id": "a0ef07673f6d998f",
@@ -8624,7 +8519,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547302/2027-northwest-region-summer-wildland-firefighter",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f355e652ae8e9dc2": {
    "id": "f355e652ae8e9dc2",
@@ -8639,7 +8534,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5533727/2027-olympic-region-summer-wildland-firefighter",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "dcc8f4a1f7fb234b": {
    "id": "dcc8f4a1f7fb234b",
@@ -8654,7 +8549,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547279/2027-pacific-cascade-region-initial-attack-20-person-handcrew",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d561023e06c09ead": {
    "id": "d561023e06c09ead",
@@ -8669,7 +8564,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547247/2027-pacific-cascade-region-summer-wildland-firefighter",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "26163aa30be60fb9": {
    "id": "26163aa30be60fb9",
@@ -8684,7 +8579,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547320/2027-south-puget-sound-region-fire-suppression-module",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "607d77a6029b448b": {
    "id": "607d77a6029b448b",
@@ -8699,7 +8594,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547315/2027-south-puget-sound-region-summer-wildland-firefighter",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "057926c91616034c": {
    "id": "057926c91616034c",
@@ -8714,7 +8609,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547322/2027-southeast-region-initial-attack-20-person-handcrews",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b78e444e03230b4a": {
    "id": "b78e444e03230b4a",
@@ -8729,7 +8624,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5547324/2027-southeast-region-summer-wildland-firefighter",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "fbcf537faa30db01": {
    "id": "fbcf537faa30db01",
@@ -8819,7 +8714,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5545511/west-side-alternative-treatment-amps-lead-permit-writer-environmental-speciali",
    "first_seen": "2026-11-16T23:14:41Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "84cb52dbcb0711a2": {
    "id": "84cb52dbcb0711a2",
@@ -8830,11 +8725,11 @@
    "state": "WA",
    "salary": "$510 per week",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-education-instructor-vashon-washington/1688273494",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "67e74931eccd368e": {
    "id": "67e74931eccd368e",
@@ -8845,11 +8740,11 @@
    "state": "WA",
    "salary": "$540 per week",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-lead-outdoor-education-instructor-vashon-washington/4621053167",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d70b88f84bde8da1": {
    "id": "d70b88f84bde8da1",
@@ -8875,11 +8770,11 @@
    "state": "OR",
    "salary": "$70,000 - $79,000 per year",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-development-manager-corvallis-oregon/8721237231",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "13c890de191f786d": {
    "id": "13c890de191f786d",
@@ -8890,11 +8785,11 @@
    "state": "OR",
    "salary": "The target annual compensation for this position is $40,000-$53,750, depending on position and location.",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-canvass-field-manager-portland-oregon/7344486614",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "da0a87180bfe26be": {
    "id": "da0a87180bfe26be",
@@ -8905,11 +8800,11 @@
    "state": "CA",
    "salary": "$89,100 - $113,000 per year",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-uc-cooperative-extension-subtropical-crops-area-advisor-serving-san-diego-and-riverside-counties-ap--24-17-san-diego-california/8942715438",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4c25b92f53040f0a": {
    "id": "4c25b92f53040f0a",
@@ -9025,11 +8920,11 @@
    "state": "CA",
    "salary": "The target annual compensation for someone with 2-5 years of relevant experience is $41,750-$46,000.",
    "deadline": "",
-   "posted": "16 days ago",
+   "posted": "17 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-campaign-advocate-los-angeles-california/6204749850",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e5d3ae60375aa315": {
    "id": "e5d3ae60375aa315",
@@ -9044,7 +8939,7 @@
    "job_type": "Exempt",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5551285/2027-helitack-aircrew-member-firefighter",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6c0fb9c4a2b3c5de": {
    "id": "6c0fb9c4a2b3c5de",
@@ -9074,7 +8969,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5550742/eastbank-hatchery-complex-operations-manager-wms-band-2-permanent-2026-0959",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b78a15509aaa0a6e": {
    "id": "b78a15509aaa0a6e",
@@ -9104,7 +8999,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5551685/hydrogeologist-1",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5c7aa8a787a85f95": {
    "id": "5c7aa8a787a85f95",
@@ -9114,12 +9009,12 @@
    "location": "Thurston County – Tumwater, WA",
    "state": "WA",
    "salary": "$69,348.00 - $93,288.00 Annually",
-   "deadline": "Closes in 2 weeks",
+   "deadline": "Closes in 1 week",
    "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5551100/land-surveyor-2",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "46e5edccafa5952e": {
    "id": "46e5edccafa5952e",
@@ -9134,7 +9029,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5544003/lead-flood-engineer-environmental-engineer-5",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f34d33a59bce94e5": {
    "id": "f34d33a59bce94e5",
@@ -9159,12 +9054,12 @@
    "location": "Out of State, WA",
    "state": "WA",
    "salary": "$80,496.00 - $108,228.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 2 weeks ago",
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5552335/transportation-engineer-3-washington-state-ferries",
    "first_seen": "2026-11-17T22:04:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "951dc60d8c507620": {
    "id": "951dc60d8c507620",
@@ -9179,7 +9074,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120216",
    "first_seen": "2026-11-18T04:46:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "329953950d08f071": {
    "id": "329953950d08f071",
@@ -9194,7 +9089,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120213",
    "first_seen": "2026-11-18T04:46:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ab3ec100cd497f30": {
    "id": "ab3ec100cd497f30",
@@ -9209,7 +9104,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120219",
    "first_seen": "2026-11-18T04:46:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "62ef58bd6d3803c7": {
    "id": "62ef58bd6d3803c7",
@@ -9239,7 +9134,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5553422/floodplains-by-design-grant-program-lead-environmental-planner-4",
    "first_seen": "2026-11-18T04:46:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3a0b0143eeb095b9": {
    "id": "3a0b0143eeb095b9",
@@ -9254,7 +9149,7 @@
    "job_type": "Seasonal - See Position Description",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5299462/washington-conservation-corps-wcc-americorps-member-multiple-openings",
    "first_seen": "2026-11-18T04:46:39Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6da7d6e040f0da57": {
    "id": "6da7d6e040f0da57",
@@ -9265,11 +9160,11 @@
    "state": "WA",
    "salary": "$17.14 per hour",
    "deadline": "",
-   "posted": "15 days ago",
+   "posted": "16 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-science-educator-port-angeles-washington/5440138496",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "dff2b27a270e1bf1": {
    "id": "dff2b27a270e1bf1",
@@ -9310,11 +9205,11 @@
    "state": "WA",
    "salary": "The target annual compensation for this position is $40,000-$53,750, depending on position and location.",
    "deadline": "",
-   "posted": "15 days ago",
+   "posted": "16 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-canvass-field-manager-seattle-washington/2658964465",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "02a151120eae4ea9": {
    "id": "02a151120eae4ea9",
@@ -9340,11 +9235,11 @@
    "state": "CA",
    "salary": "$135,000 - $155,000 per year",
    "deadline": "",
-   "posted": "15 days ago",
+   "posted": "16 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-executive-director-mammoth-lakes-california/6237265122",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "34ba9b0eb8339fb2": {
    "id": "34ba9b0eb8339fb2",
@@ -9355,11 +9250,11 @@
    "state": "CA",
    "salary": "$51,556 per year",
    "deadline": "",
-   "posted": "15 days ago",
+   "posted": "16 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-education-manager-el-portal-california/5162982370",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "39a16cacf71e3d4c": {
    "id": "39a16cacf71e3d4c",
@@ -9385,11 +9280,11 @@
    "state": "CA",
    "salary": "$24 - $28 per hour",
    "deadline": "",
-   "posted": "15 days ago",
+   "posted": "16 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-biological-technician-lakeport-california/1495049636",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3f1ca5bb32cf87c8": {
    "id": "3f1ca5bb32cf87c8",
@@ -9415,11 +9310,11 @@
    "state": "CA",
    "salary": "The target annual compensation for this position is $40,000-$53,750, depending on position and location.",
    "deadline": "",
-   "posted": "15 days ago",
+   "posted": "16 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-canvass-field-manager-oakland-california/5252333786",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "da474badc011cfa8": {
    "id": "da474badc011cfa8",
@@ -9449,7 +9344,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120246",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bbbd479105a468ce": {
    "id": "bbbd479105a468ce",
@@ -9464,7 +9359,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120225",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f0de88bca9f1ea25": {
    "id": "f0de88bca9f1ea25",
@@ -9479,7 +9374,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120224",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4339b8d6fcc3785d": {
    "id": "4339b8d6fcc3785d",
@@ -9494,7 +9389,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120220",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3dcfd5da482fd7bb": {
    "id": "3dcfd5da482fd7bb",
@@ -9509,7 +9404,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120210",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ca536fcbbf336877": {
    "id": "ca536fcbbf336877",
@@ -9519,12 +9414,12 @@
    "location": "King County - Shoreline, WA",
    "state": "WA",
    "salary": "$76,545.00 - $102,967.00 Annually",
-   "deadline": "Closes in 3 days",
+   "deadline": "Closes in 2 days",
    "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5551743/acquisition-relocation-agent-pas4",
    "first_seen": "2026-11-18T21:43:26Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "eabb1d42e3a5b037": {
    "id": "eabb1d42e3a5b037",
@@ -9569,7 +9464,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120234",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e416392ada6a87a1": {
    "id": "e416392ada6a87a1",
@@ -9584,7 +9479,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120242",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "842bac76c5812007": {
    "id": "842bac76c5812007",
@@ -9599,7 +9494,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120241",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "38c813bb5abb364f": {
    "id": "38c813bb5abb364f",
@@ -9644,7 +9539,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5554377/security-operations-engineer-it-security-senior-specialist-permanent-2026",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3be5d400c70fed90": {
    "id": "3be5d400c70fed90",
@@ -9659,7 +9554,7 @@
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5509499/wcc-crew-supervisor-1-central-puget-sound-continuous-posting",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "714ce23d5d81ee7c": {
    "id": "714ce23d5d81ee7c",
@@ -9674,7 +9569,7 @@
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5509501/wcc-crew-supervisor-1-eastern-washington-continuous-posting",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a2ffa99737c0b9cf": {
    "id": "a2ffa99737c0b9cf",
@@ -9689,7 +9584,7 @@
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5507977/wcc-crew-supervisor-1-northwest-washington-continuous-posting",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0255e92c9abdfdc6": {
    "id": "0255e92c9abdfdc6",
@@ -9704,7 +9599,7 @@
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5511161/wcc-crew-supervisor-1-peninsula-continuous-posting",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2e6fac1f0af0df2f": {
    "id": "2e6fac1f0af0df2f",
@@ -9719,7 +9614,7 @@
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5511167/wcc-crew-supervisor-1-southwest-washington-continuous-posting",
    "first_seen": "2026-11-19T04:38:08Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "394763426ac51b08": {
    "id": "394763426ac51b08",
@@ -9730,11 +9625,11 @@
    "state": "WA",
    "salary": "$69,348 - $93,288 per year",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-land-surveyor-2-tumwater-washington/9009698696",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "935f089d6171dd34": {
    "id": "935f089d6171dd34",
@@ -9760,11 +9655,11 @@
    "state": "OR",
    "salary": "$28 - $34 per hour",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-partnerships-and-outreach-coordinator-corvallis-oregon/8208196970",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e07d630f6f9663da": {
    "id": "e07d630f6f9663da",
@@ -9775,11 +9670,11 @@
    "state": "CA",
    "salary": "$4,551 - $9,787 per month",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-539007-oakland-california/6774795247",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "35a6baae28267a78": {
    "id": "35a6baae28267a78",
@@ -9790,11 +9685,11 @@
    "state": "CA",
    "salary": "$11,437 - $14,315 per month",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-senior-water-resource-control-engineer-jc-539329-san-diego-california/9433467975",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f2bb91e44353b839": {
    "id": "f2bb91e44353b839",
@@ -9805,11 +9700,11 @@
    "state": "CA",
    "salary": "Stipend $5,500.00 – $6,000.00 Monthly",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Faculty / Postdoc",
    "url": "https://www.conservationjobboard.com/job-listing-usda-ars-postdoctoral-fellowship-in-plant-biotechnology-albany-california/9993100175",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a4376fbb7d410184": {
    "id": "a4376fbb7d410184",
@@ -9820,11 +9715,11 @@
    "state": "CA",
    "salary": "$155,000 - $208,000 per year",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-biology--regulatory-permitting-director-transportation-and-infrastructure-market-san-francisco-california/3182047143",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f3eab61b0306202d": {
    "id": "f3eab61b0306202d",
@@ -9850,11 +9745,11 @@
    "state": "CA",
    "salary": "$37.95 - $42.69 per hour",
    "deadline": "",
-   "posted": "14 days ago",
+   "posted": "15 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-paid-student-intern-natural-resources-and-lands-management-division-millbrae-ca-usa-california/2172845360",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a870558188e785f2": {
    "id": "a870558188e785f2",
@@ -9884,7 +9779,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120288",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9c91be262668f0d6": {
    "id": "9c91be262668f0d6",
@@ -9899,7 +9794,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120268",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "07869ee784120dab": {
    "id": "07869ee784120dab",
@@ -9929,7 +9824,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120283",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "38fc2d7e94f2d528": {
    "id": "38fc2d7e94f2d528",
@@ -9944,7 +9839,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120302",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "fe08f4f597366992": {
    "id": "fe08f4f597366992",
@@ -9959,7 +9854,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120279",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "cad1a896714424d7": {
    "id": "cad1a896714424d7",
@@ -9974,7 +9869,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120270",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5dedd4add6a47ff5": {
    "id": "5dedd4add6a47ff5",
@@ -9989,7 +9884,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120269",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "15b1d29e8535a356": {
    "id": "15b1d29e8535a356",
@@ -10019,7 +9914,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5554870/federal-grant-lead-fiscal-analyst-4",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f7a3c08dabe06928": {
    "id": "f7a3c08dabe06928",
@@ -10029,12 +9924,12 @@
    "location": "Lewis County – Other, WA",
    "state": "WA",
    "salary": "$5,642.00 - $7,592.00 Monthly",
-   "deadline": "Closes in 1 day",
+   "deadline": "Closes in 20 hours",
    "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5555082/lead-monitoring-evaluation-biologist-fish-wildlife-biologist-3-permanent",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b15bf38be910f46f": {
    "id": "b15bf38be910f46f",
@@ -10049,7 +9944,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5545557/salmon-predation-policy-lead-environmental-planner-5-project-2026-09407",
    "first_seen": "2026-11-19T21:59:32Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "faa05c8ba853d885": {
    "id": "faa05c8ba853d885",
@@ -10059,12 +9954,12 @@
    "location": "King County – Bothell, WA",
    "state": "WA",
    "salary": "$76,545.00 - $102,967.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5555707/assistant-office-engineer-te2",
    "first_seen": "2026-11-20T04:28:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "cb41a70c4be69bf9": {
    "id": "cb41a70c4be69bf9",
@@ -10094,7 +9989,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5555446/helicopter-b206-aircraft-pilot-2",
    "first_seen": "2026-11-20T04:28:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "27e5f59e0131f673": {
    "id": "27e5f59e0131f673",
@@ -10104,12 +9999,12 @@
    "location": "King County - Seattle – Other, WA",
    "state": "WA",
    "salary": "$60,802.00 - $81,806.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 2 weeks ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5551766/highway-maintenance-worker-2-in-training-sign-crew",
    "first_seen": "2026-11-20T04:28:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "30162149e178ccb6": {
    "id": "30162149e178ccb6",
@@ -10119,12 +10014,12 @@
    "location": "Snohomish County – Everett, WA",
    "state": "WA",
    "salary": "$69,168.00 - $84,268.00 Annually",
-   "deadline": "Closes in 6 days",
+   "deadline": "Closes in 5 days",
    "posted": "Posted 2 weeks ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5556481/highway-maintenance-worker-3-incident-response-team-two-positions-everett",
    "first_seen": "2026-11-20T04:28:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2ae32f06cdcbb39c": {
    "id": "2ae32f06cdcbb39c",
@@ -10150,11 +10045,11 @@
    "state": "WA",
    "salary": "$3,715 - $4,156 per month",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-2027-seasonal-wildland-firefighter-statewide-washington/2950450191",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "771df75b26c2e313": {
    "id": "771df75b26c2e313",
@@ -10165,11 +10060,11 @@
    "state": "WA",
    "salary": "$2,952 per month",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "AmeriCorps",
    "url": "https://www.conservationjobboard.com/job-listing-washington-conservation-corps-wcc-americorps-member-multiple-openings-multiple-locations-washington/5427072930",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e18b31fd6168095b": {
    "id": "e18b31fd6168095b",
@@ -10180,11 +10075,11 @@
    "state": "CA",
    "salary": "$25 per hour",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-institutional-engagement-intern-palo-alto-california/3169352644",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "84de3826c204d2b0": {
    "id": "84de3826c204d2b0",
@@ -10195,11 +10090,11 @@
    "state": "CA",
    "salary": "$73,000 - $87,000 per year",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-people--operations-manager-bishop-california/3811449447",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "770a209492ed0f16": {
    "id": "770a209492ed0f16",
@@ -10210,11 +10105,11 @@
    "state": "CA",
    "salary": "$21 per hour",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-conservation-education-specialist-san-francisco-california/8917429415",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1ff556cd7f500a94": {
    "id": "1ff556cd7f500a94",
@@ -10225,11 +10120,11 @@
    "state": "CA",
    "salary": "$27 - $37 per hour",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-database-coordinator-bishop-california/9159569766",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5a479893486e3d2c": {
    "id": "5a479893486e3d2c",
@@ -10240,11 +10135,11 @@
    "state": "CA",
    "salary": "$85,000 - $90,000 per year",
    "deadline": "",
-   "posted": "13 days ago",
+   "posted": "14 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-risk-and-compliance-manager-long-beach-california-united-states-california/8934101619",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "54c09af43bcc745f": {
    "id": "54c09af43bcc745f",
@@ -10259,7 +10154,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120342",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "be9f9125330c96c5": {
    "id": "be9f9125330c96c5",
@@ -10274,7 +10169,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120341",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c21d487a51f59ec8": {
    "id": "c21d487a51f59ec8",
@@ -10334,7 +10229,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120316",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e2c773ffb471846c": {
    "id": "e2c773ffb471846c",
@@ -10349,7 +10244,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120209",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "195355571d7a2faa": {
    "id": "195355571d7a2faa",
@@ -10364,7 +10259,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120208",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f48056a03fc6044a": {
    "id": "f48056a03fc6044a",
@@ -10379,7 +10274,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120325",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8d3c0be1782823d3": {
    "id": "8d3c0be1782823d3",
@@ -10424,7 +10319,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120359",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "93913e6119355f34": {
    "id": "93913e6119355f34",
@@ -10439,7 +10334,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120356",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "42f3b580143fea19": {
    "id": "42f3b580143fea19",
@@ -10454,7 +10349,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120354",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bfc3ad1a4909ba2b": {
    "id": "bfc3ad1a4909ba2b",
@@ -10509,12 +10404,12 @@
    "location": "Spokane County – Spokane, WA",
    "state": "WA",
    "salary": "$88,788.00 - $119,460.00 Annually",
-   "deadline": "Closes in 1 week",
-   "posted": "Posted 1 week ago",
+   "deadline": "Closes in 6 days",
+   "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558174/assistant-consultant-liaison-te4",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "211dc93336f03af0": {
    "id": "211dc93336f03af0",
@@ -10525,11 +10420,11 @@
    "state": "WA",
    "salary": "$98,064.00 - $131,868.00 Annually",
    "deadline": "Continuous",
-   "posted": "Posted 1 week ago",
+   "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5551825/climate-policy-cap-and-invest-industrial-decarbonization-lead-engineer-environm",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8748c92914d0c549": {
    "id": "8748c92914d0c549",
@@ -10539,12 +10434,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$4,300.00 - $5,779.00 Monthly",
-   "deadline": "Closes in 1 day",
-   "posted": "Posted 1 week ago",
+   "deadline": "Closes in 20 hours",
+   "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558114/contracts-consultant-contracts-specialist-1-non-permanent-2026-09778",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4398b28b431ddd65": {
    "id": "4398b28b431ddd65",
@@ -10554,12 +10449,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$4,980.00 - $6,708.00 Monthly",
-   "deadline": "Closes in 4 days",
-   "posted": "Posted 1 week ago",
+   "deadline": "Closes in 3 days",
+   "posted": "Posted 2 weeks ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558177/contracts-consultant-contracts-specialist-2-permanent-2026-09788",
    "first_seen": "2026-11-21T04:22:04Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "cabadead378b5a5d": {
    "id": "cabadead378b5a5d",
@@ -10585,11 +10480,11 @@
    "state": "WA",
    "salary": "$25.50 - $26.50 per hour",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---south-puget-sound-puyallup-washington/8650866553",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e958420c07896277": {
    "id": "e958420c07896277",
@@ -10600,11 +10495,11 @@
    "state": "WA",
    "salary": "$25.50 - $26.50 per hour",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---darrington-ranger-district-darrington--verlot-washington/4203113064",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6ea7836dfc886451": {
    "id": "6ea7836dfc886451",
@@ -10615,11 +10510,11 @@
    "state": "WA",
    "salary": "$25.50 - $26.50 per hour",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader-pro-crew-north-bend-washington/9728412380",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "27f73be9eec93d3d": {
    "id": "27f73be9eec93d3d",
@@ -10630,11 +10525,11 @@
    "state": "WA",
    "salary": "$6,229 - $8,374 per month",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-helicopter-pilot---wildland-fire-tumwater-washington/1818749324",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ea430d16150ab901": {
    "id": "ea430d16150ab901",
@@ -10645,11 +10540,11 @@
    "state": "CA",
    "salary": "Starting salary at $98,000 annually",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-stewardship-program-manager---infrastructure-santa-rosa-california/2642314228",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f55ba718c55206d4": {
    "id": "f55ba718c55206d4",
@@ -10660,11 +10555,11 @@
    "state": "CA",
    "salary": "$4,551 - $9,787 per month",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-539345-south-lake-tahoe-california/4158257159",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4e4e3d72cfbf1a4b": {
    "id": "4e4e3d72cfbf1a4b",
@@ -10675,11 +10570,11 @@
    "state": "CA",
    "salary": "$98,125 - $111,875 per year",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-strategic-initiatives-manager-executive-office-san-francisco-california/7700630972",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c88626d2004cc4ed": {
    "id": "c88626d2004cc4ed",
@@ -10705,11 +10600,11 @@
    "state": "CA",
    "salary": "$19 - $20 per hour",
    "deadline": "",
-   "posted": "10 days ago",
+   "posted": "11 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-husbandry-coordinator-walnut-creek-california/7117076542",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8790c85224b344bd": {
    "id": "8790c85224b344bd",
@@ -10769,7 +10664,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120365",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0968020b3eb72f9e": {
    "id": "0968020b3eb72f9e",
@@ -10794,12 +10689,12 @@
    "location": "Thurston County – Tumwater, WA",
    "state": "WA",
    "salary": "$80,496.00 - $108,228.00 Annually",
-   "deadline": "Closes in 5 days",
+   "deadline": "Closes in 4 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559112/environmental-justice-data-analysis-tps4",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "834f3b26467eb20d": {
    "id": "834f3b26467eb20d",
@@ -10814,7 +10709,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559441/assistant-materials-quality-assurance-engineer-te4",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "41db9099ceca8ec3": {
    "id": "41db9099ceca8ec3",
@@ -10824,12 +10719,12 @@
    "location": "Chelan County – Wenatchee, WA",
    "state": "WA",
    "salary": "$66,072.00 - $76,608.00 Annually",
-   "deadline": "Closes in 4 days",
-   "posted": "Posted 3 days ago",
+   "deadline": "Closes in 3 days",
+   "posted": "Posted 4 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559025/bridge-maintenance-specialist-2",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "20053167bca570a0": {
    "id": "20053167bca570a0",
@@ -10839,12 +10734,12 @@
    "location": "Thurston County – Lacey, WA",
    "state": "WA",
    "salary": "$103,320.00 - $126,504.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559628/communications-manager-wms2-rail-freight-ports-division",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "35f6e98e1c83c606": {
    "id": "35f6e98e1c83c606",
@@ -10854,12 +10749,12 @@
    "location": "King County – Enumclaw, WA",
    "state": "WA",
    "salary": "$51,756.00 - $69,372.00 Annually",
-   "deadline": "Closes in 3 days",
+   "deadline": "Closes in 2 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5557418/fiscal-analyst-accounts-payable-payroll-fiscal-analyst-1-fa1",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0e40e8bbb016b4ae": {
    "id": "0e40e8bbb016b4ae",
@@ -10869,12 +10764,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$72,900.00 - $98,064.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558973/gis-specialist-tps3",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "09785e454cf75841": {
    "id": "09785e454cf75841",
@@ -10884,12 +10779,12 @@
    "location": "Lewis County – Chehalis, WA",
    "state": "WA",
    "salary": "$50,412.00 - $67,704.00 Annually",
-   "deadline": "Closes in 3 days",
+   "deadline": "Closes in 2 days",
    "posted": "Posted 1 week ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5557957/hand-crew-foreman-wildland-fire-management-supervisor-wfmsup",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2399afdc4dbbd48a": {
    "id": "2399afdc4dbbd48a",
@@ -10899,12 +10794,12 @@
    "location": "Multiple Locations - Western Washington, WA",
    "state": "WA",
    "salary": "$29.42 - $34.61 Hourly",
-   "deadline": "Closes in 6 days",
+   "deadline": "Closes in 5 days",
    "posted": "Posted 1 week ago",
    "job_type": "On-Call",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558540/on-call-deckhand-washington-state-ferries",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "fb2ecaa582cbf644": {
    "id": "fb2ecaa582cbf644",
@@ -10914,12 +10809,12 @@
    "location": "Pierce County – Tacoma, WA",
    "state": "WA",
    "salary": "$66,072.00 - $98,064.00 Annually",
-   "deadline": "Closes in 5 days",
+   "deadline": "Closes in 4 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559040/transportation-engineer-2-in-training",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7118d37ba1a9414e": {
    "id": "7118d37ba1a9414e",
@@ -10949,7 +10844,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559738/wireless-communications-systems-technician-2-full-time-perm-2026-9818",
    "first_seen": "2026-11-24T07:10:05Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "516708aefda7777d": {
    "id": "516708aefda7777d",
@@ -10990,11 +10885,11 @@
    "state": "WA",
    "salary": "$25 per hour",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-assistant-trail-crew-leader---pro-crew-north-bend-washington/6274678085",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "197a7173d41ae3d6": {
    "id": "197a7173d41ae3d6",
@@ -11005,11 +10900,11 @@
    "state": "WA",
    "salary": "$25.50 - $26.50 per hour",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader-backcountry-response-teams-north-bend-washington/2198511844",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2148da91f7ef3e31": {
    "id": "2148da91f7ef3e31",
@@ -11020,11 +10915,11 @@
    "state": "WA",
    "salary": "$25.50 - $26.50 per hour",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---central-washington-cle-elum-washington/6464059538",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1bd579e08402d2f1": {
    "id": "1bd579e08402d2f1",
@@ -11035,11 +10930,11 @@
    "state": "WA",
    "salary": "$600 per week",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "AmeriCorps",
    "url": "https://www.conservationjobboard.com/job-listing-hydropower-assistance-program-fellow---americorps-nps-seattle-office-909-first-avenue-seattle-wa-98104-washington/2569638441",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "46db92944ca9bd83": {
    "id": "46db92944ca9bd83",
@@ -11050,11 +10945,11 @@
    "state": "OR",
    "salary": "$60,000 - $70,000 per year",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-staff-accountant-ashland-oregon/9319934729",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "416f410530b8e256": {
    "id": "416f410530b8e256",
@@ -11065,11 +10960,11 @@
    "state": "OR",
    "salary": "The target annual compensation for this entry-level position is $40,000 in the first year.",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-sustainable-fashion-campaign-associate-portland-oregon/2477642430",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f6fb152d1c357d3b": {
    "id": "f6fb152d1c357d3b",
@@ -11080,11 +10975,11 @@
    "state": "CA",
    "salary": "$30 - $40 per hour",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-conservation-director-boonville-california/8038939443",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "51c92c69af574a53": {
    "id": "51c92c69af574a53",
@@ -11095,11 +10990,11 @@
    "state": "CA",
    "salary": "Stipend $6,000.00 Monthly",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Faculty / Postdoc",
    "url": "https://www.conservationjobboard.com/job-listing-usda-ars-postdoctoral-fellowship-in-biomass-recycling-in-woody-perennial-crops-davis-california/3950396232",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ae16fc1eadde187c": {
    "id": "ae16fc1eadde187c",
@@ -11110,11 +11005,11 @@
    "state": "CA",
    "salary": "$8,577 - $11,318 per month",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-research-scientist-staff-sacramento-california/5637469741",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1168bae427e2495b": {
    "id": "1168bae427e2495b",
@@ -11125,11 +11020,11 @@
    "state": "CA",
    "salary": "The target annual compensation for this entry-level position is $40,000 in the first year.",
    "deadline": "",
-   "posted": "9 days ago",
+   "posted": "10 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-development-assistant-los-angeles-california/4453595156",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8375aca14335e61a": {
    "id": "8375aca14335e61a",
@@ -11139,12 +11034,12 @@
    "location": "Chelan County – Wenatchee, WA",
    "state": "WA",
    "salary": "$66,072.00 - $98,064.00 Annually",
-   "deadline": "Closes in 5 days",
+   "deadline": "Closes in 4 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559920/assistant-office-engineer-te2-in-training",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ff19c4b4835d126f": {
    "id": "ff19c4b4835d126f",
@@ -11154,12 +11049,12 @@
    "location": "Kitsap County – Other, WA",
    "state": "WA",
    "salary": "$23.26 - $36.82 Hourly",
-   "deadline": "Closes in 5 days",
+   "deadline": "Closes in 4 days",
    "posted": "Posted 1 week ago",
    "job_type": "Internship",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561128/eh-apprentice-welder-washington-state-ferries",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0a2697ae9bb08f19": {
    "id": "0a2697ae9bb08f19",
@@ -11174,7 +11069,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5553131/groundwater-quality-hydrogeologist-hydrogeologist-3",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "55c5b63c29ba7153": {
    "id": "55c5b63c29ba7153",
@@ -11189,7 +11084,7 @@
    "job_type": "Project (limited duration)",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5559785/inspector-specialist-marine-washington-state-ferries",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "10b7730e23ec39b7": {
    "id": "10b7730e23ec39b7",
@@ -11199,12 +11094,12 @@
    "location": "Thurston County – Lacey, WA",
    "state": "WA",
    "salary": "$66,072.00 - $88,788.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5560537/passenger-rail-financial-analyst-fa4",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3535723af6fd3f31": {
    "id": "3535723af6fd3f31",
@@ -11214,12 +11109,12 @@
    "location": "Thurston County – Lacey, WA",
    "state": "WA",
    "salary": "$72,900.00 - $98,064.00 Annually",
-   "deadline": "Closes in 5 days",
+   "deadline": "Closes in 4 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5560961/property-management-specialist-pas4",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c59f3a2156fbe32f": {
    "id": "c59f3a2156fbe32f",
@@ -11229,12 +11124,12 @@
    "location": "Thurston County – Lacey, WA",
    "state": "WA",
    "salary": "$88,788.00 - $119,460.00 Annually",
-   "deadline": "Closes in 4 days",
+   "deadline": "Closes in 3 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558891/transportation-planning-specialist-5-budget-financial-analysis-division",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2c1196124332f8b3": {
    "id": "2c1196124332f8b3",
@@ -11244,12 +11139,12 @@
    "location": "King County - Seattle – Other, WA",
    "state": "WA",
    "salary": "$93,227.00 - $125,433.00 Annually",
-   "deadline": "Closes in 1 week",
+   "deadline": "Closes in 6 days",
    "posted": "Posted 1 week ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561640/construction-coordination-supervisor-te4",
    "first_seen": "2026-11-25T05:44:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "19c9f99718484b80": {
    "id": "19c9f99718484b80",
@@ -11259,12 +11154,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$4,980.00 - $6,708.00 Monthly",
-   "deadline": "Closes in 1 day",
+   "deadline": "Closes in 20 hours",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561606/contracts-consultant-contracts-specialist-2-permanent-2026-09882",
    "first_seen": "2026-11-25T05:44:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b6556fbecdec523e": {
    "id": "b6556fbecdec523e",
@@ -11274,12 +11169,12 @@
    "location": "Whatcom County – Bellingham, WA",
    "state": "WA",
    "salary": "$69,348.00 - $84,528.00 Annually",
-   "deadline": "Closes in 5 days",
+   "deadline": "Closes in 4 days",
    "posted": "Posted 1 week ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561611/highway-maintenance-supervisor",
    "first_seen": "2026-11-25T05:44:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "73907685e8721b54": {
    "id": "73907685e8721b54",
@@ -11289,12 +11184,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$5,240.00 - $7,044.00 Monthly",
-   "deadline": "Closes in 1 day",
+   "deadline": "Closes in 20 hours",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561574/purchasing-card-administrator-fiscal-analyst-3-permanent-2026-09879",
    "first_seen": "2026-11-25T05:44:22Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "269dde5f06cc47a8": {
    "id": "269dde5f06cc47a8",
@@ -11305,11 +11200,11 @@
    "state": "WA",
    "salary": "$80,352 - $108,024 per year",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-groundwater-quality-hydrogeologist-hydrogeologist-3-lacet-washington/3473047483",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7238d2260f81c6ba": {
    "id": "7238d2260f81c6ba",
@@ -11335,11 +11230,11 @@
    "state": "WA",
    "salary": "$18.90 - $38.49 per hour",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-natural-resource-specialist-or-conservation-planner-clarkston-washington/6641688047",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "948977b77457b2db": {
    "id": "948977b77457b2db",
@@ -11350,11 +11245,11 @@
    "state": "OR",
    "salary": "$21.00/hr",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seed-collection-crew-member-blm-lakeview-oregon-lakeview-oregon/3560441408",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c99acae9fd42c919": {
    "id": "c99acae9fd42c919",
@@ -11365,11 +11260,11 @@
    "state": "CA",
    "salary": "$4,551 - $9,787 per month",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-rancho-cordova-california/6213086522",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a1032a03fb37a255": {
    "id": "a1032a03fb37a255",
@@ -11380,11 +11275,11 @@
    "state": "CA",
    "salary": "$6,488 - $12,152 per month",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-san-luis-obispo-california/1527023541",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "95c576b6a7bb79da": {
    "id": "95c576b6a7bb79da",
@@ -11395,11 +11290,11 @@
    "state": "CA",
    "salary": "$8,055 - $11,269 per month",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-senior-environmental-scientist-specialist-sacramento-california/9060436114",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "fd537c5bf4009f44": {
    "id": "fd537c5bf4009f44",
@@ -11410,11 +11305,11 @@
    "state": "CA",
    "salary": "$6,488 - $12,152 per month",
    "deadline": "",
-   "posted": "8 days ago",
+   "posted": "9 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-san-luis-obispo-california/8033288393",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "43b41353c2c0a633": {
    "id": "43b41353c2c0a633",
@@ -11429,7 +11324,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562687/assistant-regional-administrator-construction",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6f3b0a90dcdad415": {
    "id": "6f3b0a90dcdad415",
@@ -11439,12 +11334,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$66,072.00 - $88,788.00 Annually",
-   "deadline": "Closes in 6 days",
+   "deadline": "Closes in 5 days",
    "posted": "Posted 1 week ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561519/finance-workday-analyst-fiscal-analyst-4",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7626eb183591e4c7": {
    "id": "7626eb183591e4c7",
@@ -11454,12 +11349,12 @@
    "location": "Asotin County – Clarkston, WA",
    "state": "WA",
    "salary": "$3,653.00 - $4,866.00 Monthly",
-   "deadline": "Closes in 3 days",
+   "deadline": "Closes in 2 days",
    "posted": "Posted 1 week ago",
    "job_type": "Full Time - Non-Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562174/steelhead-weir-smolt-trap-technician-scientific-technician-2-non-perm-2-ope",
    "first_seen": "2026-11-25T22:58:36Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7121cd4157b957e6": {
    "id": "7121cd4157b957e6",
@@ -11474,7 +11369,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562725/transportation-technician-3-in-training-multiple",
    "first_seen": "2026-11-26T05:34:20Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b174613fc56ce2c3": {
    "id": "b174613fc56ce2c3",
@@ -11485,11 +11380,11 @@
    "state": "WA",
    "salary": "$50,412 - $67,704 per year",
    "deadline": "",
-   "posted": "7 days ago",
+   "posted": "8 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-wildland-fire-hand-crew-foreman-chehalis-washington/4039320634",
    "first_seen": "2026-11-26T22:51:11Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "539e12e91b6a0a31": {
    "id": "539e12e91b6a0a31",
@@ -11500,11 +11395,11 @@
    "state": "OR",
    "salary": "$8,299 - $12,835 per month",
    "deadline": "",
-   "posted": "7 days ago",
+   "posted": "8 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-deputy-administrator-marine-and-columbia-river-salem-oregon/8535880631",
    "first_seen": "2026-11-26T22:51:11Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b6b923694b32cfb3": {
    "id": "b6b923694b32cfb3",
@@ -11515,11 +11410,11 @@
    "state": "CA",
    "salary": "$25.89 per hour",
    "deadline": "",
-   "posted": "7 days ago",
+   "posted": "8 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-san-clemente-island-research-assistant-i---seasonal-san-clemente-island-california/4408478014",
    "first_seen": "2026-11-26T22:51:11Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bdf0cac302eaa01a": {
    "id": "bdf0cac302eaa01a",
@@ -11530,11 +11425,11 @@
    "state": "CA",
    "salary": "$26.00/hr",
    "deadline": "",
-   "posted": "7 days ago",
+   "posted": "8 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-vegetation-technician-nps-sausalito-ca-sausalito-california/9187116097",
    "first_seen": "2026-11-26T22:51:11Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2c84c0cadabdf4e3": {
    "id": "2c84c0cadabdf4e3",
@@ -11549,7 +11444,7 @@
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5556718/toxics-cleanup-program-budget-manager-wms-band-2",
    "first_seen": "2026-11-26T22:51:11Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "11cc66b03919a9ad": {
    "id": "11cc66b03919a9ad",
@@ -11560,11 +11455,11 @@
    "state": "OR",
    "salary": "The target annual compensation for this entry-level position is $40,000 in the first year.",
    "deadline": "",
-   "posted": "6 days ago",
+   "posted": "7 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-plastic-free-waters-campaign-associate-portland-oregon/5888966653",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "52b18fdcf9469311": {
    "id": "52b18fdcf9469311",
@@ -11575,11 +11470,11 @@
    "state": "CA",
    "salary": "volunteer",
    "deadline": "",
-   "posted": "6 days ago",
+   "posted": "7 days ago",
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-volunteer-social-media-volunteer-for-conservation-non-profit-mill-valley-california/2910532415",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5c0f08d85a23e69c": {
    "id": "5c0f08d85a23e69c",
@@ -11590,11 +11485,11 @@
    "state": "CA",
    "salary": "volunteer",
    "deadline": "",
-   "posted": "6 days ago",
+   "posted": "7 days ago",
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-field-volunteer-for-a-conservation-non-profit-mill-valley-california/7389204017",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1d79f70595a100c3": {
    "id": "1d79f70595a100c3",
@@ -11605,11 +11500,11 @@
    "state": "CA",
    "salary": "$25 - $30 per hour",
    "deadline": "",
-   "posted": "6 days ago",
+   "posted": "7 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-sierra-nevada-yellow-legged-frog-project-manager-quincy-california/2880636118",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c67ff68a284fa970": {
    "id": "c67ff68a284fa970",
@@ -11620,11 +11515,11 @@
    "state": "CA",
    "salary": "$18 - $22 per hour",
    "deadline": "",
-   "posted": "6 days ago",
+   "posted": "7 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-field-technician-quincy-california/3618861664",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "488e3f55d5f3e8a1": {
    "id": "488e3f55d5f3e8a1",
@@ -11635,11 +11530,11 @@
    "state": "CA",
    "salary": "Staff positions and leader positions start at $25/hr.  Members are paid $19+ per hour.",
    "deadline": "",
-   "posted": "6 days ago",
+   "posted": "7 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-various-seasonal-positions-for-staff-and-members-bishop-california/4784399903",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f7105cee56642aff": {
    "id": "f7105cee56642aff",
@@ -11650,11 +11545,11 @@
    "state": "CA",
    "salary": "Unpaid",
    "deadline": "",
-   "posted": "3 days ago",
+   "posted": "4 days ago",
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-rehabilitation-intern-ojai-california/4155121914",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3b72ae1189335d78": {
    "id": "3b72ae1189335d78",
@@ -11669,7 +11564,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120405",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "65c80e1e05a15942": {
    "id": "65c80e1e05a15942",
@@ -11699,7 +11594,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120474",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5145cf1c3c4ecc98": {
    "id": "5145cf1c3c4ecc98",
@@ -11714,7 +11609,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120401",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6f7f835158176bc9": {
    "id": "6f7f835158176bc9",
@@ -11729,7 +11624,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120415",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2d6b9943abd81447": {
    "id": "2d6b9943abd81447",
@@ -11744,7 +11639,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120460",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "16f7a12ba6fdbf7e": {
    "id": "16f7a12ba6fdbf7e",
@@ -11759,7 +11654,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120478",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "417104dcdfce5b8a": {
    "id": "417104dcdfce5b8a",
@@ -11774,7 +11669,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120492",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "980637a68a30222a": {
    "id": "980637a68a30222a",
@@ -11789,7 +11684,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120457",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d2691a6ca5659146": {
    "id": "d2691a6ca5659146",
@@ -11804,7 +11699,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120477",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "efd2602157907f48": {
    "id": "efd2602157907f48",
@@ -11819,7 +11714,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120442",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8758a7d0f96c947c": {
    "id": "8758a7d0f96c947c",
@@ -11834,7 +11729,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120438",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "485371753abfce60": {
    "id": "485371753abfce60",
@@ -11849,7 +11744,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120416",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "481c9b69aa9ce512": {
    "id": "481c9b69aa9ce512",
@@ -11864,7 +11759,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120454",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "02dac84bd7f257b5": {
    "id": "02dac84bd7f257b5",
@@ -11879,7 +11774,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120464",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "30b546eb45db6073": {
    "id": "30b546eb45db6073",
@@ -11894,7 +11789,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120465",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e6356481690575c9": {
    "id": "e6356481690575c9",
@@ -11905,11 +11800,11 @@
    "state": "WA",
    "salary": "$103,320.00 - $126,504.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5564014/assistant-project-engineer",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "4ec13d7dbc0a8f33": {
    "id": "4ec13d7dbc0a8f33",
@@ -11924,7 +11819,7 @@
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5488460/call-taker-communications-officer-assistant-fulltime-perm-2026-07801",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "20840d7965f26c80": {
    "id": "20840d7965f26c80",
@@ -11935,11 +11830,11 @@
    "state": "WA",
    "salary": "$66,072.00 - $88,788.00 Annually",
    "deadline": "Closes in 3 weeks",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5561671/fiscal-analyst-4",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "20cf6c8e7cd6580b": {
    "id": "20cf6c8e7cd6580b",
@@ -11950,11 +11845,11 @@
    "state": "WA",
    "salary": "$71,136.00 - $95,676.00 Annually",
    "deadline": "Closes in 2 weeks",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562386/herpetofauna-species-lead-fish-wildlife-biologist-4-permanent-2026-09904",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "62588333cbd9979a": {
    "id": "62588333cbd9979a",
@@ -11965,11 +11860,11 @@
    "state": "WA",
    "salary": "$69,348.00 - $93,288.00 Annually",
    "deadline": "Continuous",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5556740/public-engagement-planner-environmental-planner-3",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "df09fcb09252fb41": {
    "id": "df09fcb09252fb41",
@@ -11980,11 +11875,11 @@
    "state": "WA",
    "salary": "$86,688.00 - $116,544.00 Annually",
    "deadline": "Closes in 3 weeks",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5560566/public-land-survey-office-plso-supervisor-land-surveyor-4-ls4",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "da4b2d496c533299": {
    "id": "da4b2d496c533299",
@@ -11995,11 +11890,11 @@
    "state": "WA",
    "salary": "$69,348.00 - $93,288.00 Annually",
    "deadline": "Continuous",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562013/solid-waste-planner-grants-specialist-environmental-specialist-4",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "651b3d2740659c7c": {
    "id": "651b3d2740659c7c",
@@ -12010,11 +11905,11 @@
    "state": "WA",
    "salary": "$80,496.00 - $108,228.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 3 days ago",
+   "posted": "Posted 4 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5563625/transportation-engineer-3",
    "first_seen": "2026-12-01T04:30:40Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2387e249a2eb1a45": {
    "id": "2387e249a2eb1a45",
@@ -12025,11 +11920,11 @@
    "state": "OR",
    "salary": "$72,000 - $80,000 per year",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-hr-operations--governance-manager-portland-oregon/3178875157",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "545cb41f193556bd": {
    "id": "545cb41f193556bd",
@@ -12040,11 +11935,11 @@
    "state": "CA",
    "salary": "$7,172 - $8,910 per month",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-accounting-administrator-i-supervisor-sacramento-california/1954577353",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0224bd8fde2fc328": {
    "id": "0224bd8fde2fc328",
@@ -12055,11 +11950,11 @@
    "state": "CA",
    "salary": "$18.26 - $21.67 per hour",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-scientific-aid-jc-537013-los-angeles-california/4512559960",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "43959eb189ff28f8": {
    "id": "43959eb189ff28f8",
@@ -12070,11 +11965,11 @@
    "state": "CA",
    "salary": "$8,766 - $10,973 per month",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-public-utilities-regulatory-analyst-iv-sacramento-oakland-or-lakewood-california/6244870229",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "cfe5858f26356c24": {
    "id": "cfe5858f26356c24",
@@ -12085,11 +11980,11 @@
    "state": "CA",
    "salary": "$7,172 - $8,910 per month",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-accounting-administrator-i-supervisor-jc-540980-sacramento-california/4431829968",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2ec3ee6991cd205a": {
    "id": "2ec3ee6991cd205a",
@@ -12100,11 +11995,11 @@
    "state": "CA",
    "salary": "$67,000 - $80,000 per year",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-predator-biologist-san-diego-orange--los-angeles-counties-ca-california/9196293097",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9e8a132b4bea0d1a": {
    "id": "9e8a132b4bea0d1a",
@@ -12115,11 +12010,11 @@
    "state": "CA",
    "salary": "$32 - $60 per hour",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-on-call-avian-biologist-san-diego-orange--los-angeles-counties-ca-california/6712982530",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6ca888913e281297": {
    "id": "6ca888913e281297",
@@ -12130,11 +12025,11 @@
    "state": "CA",
    "salary": "$31.55 per hour",
    "deadline": "",
-   "posted": "2 days ago",
+   "posted": "3 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-security-manager-san-diego-california/9663175897",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "37535972b967eecb": {
    "id": "37535972b967eecb",
@@ -12149,7 +12044,7 @@
    "job_type": "",
    "url": "https://miamioh.edu/cas/graduate-studies/project-dragonfly/",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8d8018d1fd15e60d": {
    "id": "8d8018d1fd15e60d",
@@ -12160,11 +12055,11 @@
    "state": "WA",
    "salary": "$69,348 - $93,288 per year",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-west-side-alternative-treatment-amps-lead-permit-writer-environmental-specialist-4-richland-washington/4929119492",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "1fb47b4d972695a5": {
    "id": "1fb47b4d972695a5",
@@ -12175,11 +12070,11 @@
    "state": "OR",
    "salary": "$22.44 - $27.78 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-monitoring-techniciancrew-member-enterprise-oregon/6004131926",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ae17565a378c0ee9": {
    "id": "ae17565a378c0ee9",
@@ -12190,11 +12085,11 @@
    "state": "OR",
    "salary": "$20.89 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-point-count-technicians-ashland-oregon/8561758696",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a6d20e002066fcf3": {
    "id": "a6d20e002066fcf3",
@@ -12205,11 +12100,11 @@
    "state": "OR",
    "salary": "$24.22 - $29.74 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-monitoring-techniciancrew-lead-enterprise-oregon/2465800261",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d660be860ddf2b52": {
    "id": "d660be860ddf2b52",
@@ -12220,11 +12115,11 @@
    "state": "CA",
    "salary": "$3,829 - $4,794 per month",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-office-technician-typing-jc-541263-sacramento-california/2947443849",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0b3fa62df68f0c32": {
    "id": "0b3fa62df68f0c32",
@@ -12235,11 +12130,11 @@
    "state": "CA",
    "salary": "$130,000 - $160,000 per year",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-senior-coastal-adaptationpermitting-specialist-san-francisco-california/4614934509",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f0342554e8eb27ea": {
    "id": "f0342554e8eb27ea",
@@ -12250,11 +12145,11 @@
    "state": "CA",
    "salary": "$33.20 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-2027-internship-opportunities-san-jose-california/2369446135",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ed2aa6d32ddfbf65": {
    "id": "ed2aa6d32ddfbf65",
@@ -12265,11 +12160,11 @@
    "state": "CA",
    "salary": "$6,942 - $9,799 per month",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-research-scientist---aquatic-ecologistinvasion-ecologist-west-sacramento-california/1566772991",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c272b43d778a26fb": {
    "id": "c272b43d778a26fb",
@@ -12280,11 +12175,11 @@
    "state": "CA",
    "salary": "$20.79 - $31.34 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-accounting-specialist-taylorsville-california/4205002282",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "92c6982a3951e5a2": {
    "id": "92c6982a3951e5a2",
@@ -12295,11 +12190,11 @@
    "state": "CA",
    "salary": "$20 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-educator-i-solana-beach-california/2926409527",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a8763dea04537d8c": {
    "id": "a8763dea04537d8c",
@@ -12310,11 +12205,11 @@
    "state": "CA",
    "salary": "$6,942 - $9,799 per month",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-research-scientist---aquatic-ecologistinvasion-ecologistinvertebrate-ecologist-west-sacramento-california/2737304908",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "2565d195584d9e23": {
    "id": "2565d195584d9e23",
@@ -12325,11 +12220,11 @@
    "state": "CA",
    "salary": "$88,000 per year",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-senior-accountant-glen-ellen-california/4931254751",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c803278ac9e6bf73": {
    "id": "c803278ac9e6bf73",
@@ -12340,11 +12235,11 @@
    "state": "CA",
    "salary": "$20.89 per hour",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-nest-search-technicians-redding-california/8072968542",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "199e3cb89c742cab": {
    "id": "199e3cb89c742cab",
@@ -12355,11 +12250,11 @@
    "state": "CA",
    "salary": "$36.97/hr",
    "deadline": "",
-   "posted": "Yesterday",
+   "posted": "2 days ago",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-geographic-information-system-gis-specialist-nps-golden-gate-national-recreation-area-san-francisco-california/5720180098",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9f1ec7193cda2e2e": {
    "id": "9f1ec7193cda2e2e",
@@ -12374,7 +12269,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120411",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9e0adc84a4e3ef22": {
    "id": "9e0adc84a4e3ef22",
@@ -12389,7 +12284,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120505",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ee1458ad9b2b7767": {
    "id": "ee1458ad9b2b7767",
@@ -12404,7 +12299,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120412",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "16af1251e463ea0e": {
    "id": "16af1251e463ea0e",
@@ -12419,7 +12314,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120413",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6faf1b7894e94c44": {
    "id": "6faf1b7894e94c44",
@@ -12434,7 +12329,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120377",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "329eb19e2ac82058": {
    "id": "329eb19e2ac82058",
@@ -12449,7 +12344,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120378",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3903fd49cf18bff3": {
    "id": "3903fd49cf18bff3",
@@ -12464,7 +12359,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120548",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d57da9ffeaeb22c2": {
    "id": "d57da9ffeaeb22c2",
@@ -12479,7 +12374,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120539",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a9ae4a730e2ff685": {
    "id": "a9ae4a730e2ff685",
@@ -12494,7 +12389,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120537",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "e52043a2d960795b": {
    "id": "e52043a2d960795b",
@@ -12509,7 +12404,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120517",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5fd81654b9bb8448": {
    "id": "5fd81654b9bb8448",
@@ -12524,7 +12419,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120549",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "56aaaba30b982aaf": {
    "id": "56aaaba30b982aaf",
@@ -12539,7 +12434,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120542",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b3779631f4e2c250": {
    "id": "b3779631f4e2c250",
@@ -12554,7 +12449,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120414",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c0143528e1832292": {
    "id": "c0143528e1832292",
@@ -12569,7 +12464,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120373",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "801145d172623005": {
    "id": "801145d172623005",
@@ -12584,7 +12479,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120524",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "b09188232ddc0f8d": {
    "id": "b09188232ddc0f8d",
@@ -12595,11 +12490,11 @@
    "state": "WA",
    "salary": "$4,866.00 - $5,240.00 Monthly",
    "deadline": "Closes in 4 months",
-   "posted": "Posted 2 days ago",
+   "posted": "Posted 3 days ago",
    "job_type": "Seasonal",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5558043/2027-wildland-fire-aviation-fuel-support-truck-driver",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ca636ce5998a1624": {
    "id": "ca636ce5998a1624",
@@ -12610,11 +12505,11 @@
    "state": "WA",
    "salary": "$103,320.00 - $126,504.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 2 days ago",
+   "posted": "Posted 3 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565281/capital-systems-organizational-change-manager-wms2",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "39e2d8365c1ff39a": {
    "id": "39e2d8365c1ff39a",
@@ -12624,12 +12519,12 @@
    "location": "Spokane County – Other, WA",
    "state": "WA",
    "salary": "$45,924.00 - $67,704.00 Annually",
-   "deadline": "Closes in 5 days",
-   "posted": "Posted 2 days ago",
+   "deadline": "Closes in 4 days",
+   "posted": "Posted 3 days ago",
    "job_type": "Seasonal",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565517/fire-forest-health-engine-boss-wildland-fire-management-supervisor-wfmsup-wfm",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bfda8796f5fecdba": {
    "id": "bfda8796f5fecdba",
@@ -12640,11 +12535,11 @@
    "state": "WA",
    "salary": "$69,372.00 - $93,216.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 2 days ago",
+   "posted": "Posted 3 days ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5562769/forest-practices-coordinator-natural-resource-specialist-4-nrs4",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "ae0ee7f2b4769962": {
    "id": "ae0ee7f2b4769962",
@@ -12655,11 +12550,11 @@
    "state": "WA",
    "salary": "$50,450.00 - $93,227.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 2 days ago",
+   "posted": "Posted 3 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5564147/materials-tester-tt3-in-training-multiple-positions",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "672e61daf23a6117": {
    "id": "672e61daf23a6117",
@@ -12669,12 +12564,12 @@
    "location": "Clark County – Other, WA",
    "state": "WA",
    "salary": "$44,856.00 - $59,760.00 Annually",
-   "deadline": "Closes in 5 days",
-   "posted": "Posted 2 days ago",
+   "deadline": "Closes in 4 days",
+   "posted": "Posted 3 days ago",
    "job_type": "Full Time - Non-Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5565196/recreation-natural-resource-technician-nrt3",
    "first_seen": "2026-12-02T12:18:10Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "a3b24feeadf4a3f2": {
    "id": "a3b24feeadf4a3f2",
@@ -12689,7 +12584,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120556",
    "first_seen": "2026-12-02T18:39:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "067d79d4222c437a": {
    "id": "067d79d4222c437a",
@@ -12704,7 +12599,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120552",
    "first_seen": "2026-12-02T18:39:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "52129e6f0081edf3": {
    "id": "52129e6f0081edf3",
@@ -12719,7 +12614,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120550",
    "first_seen": "2026-12-02T18:39:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9f3f1705950edd3b": {
    "id": "9f3f1705950edd3b",
@@ -12734,7 +12629,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120553",
    "first_seen": "2026-12-02T18:39:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "be9e079dda9378a4": {
    "id": "be9e079dda9378a4",
@@ -12745,11 +12640,11 @@
    "state": "WA",
    "salary": "$34.12 - $44.35 per hour",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-program-manager-vancouver-washington/9994468915",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "708034f0d570a3cc": {
    "id": "708034f0d570a3cc",
@@ -12760,11 +12655,11 @@
    "state": "WA",
    "salary": "$3,653 - $4,866 per month",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-steelhead-weirsmolt-trap-technician---scientific-technician-2---non-perm---2-openings---2026-09896-clarkston-washington/7791761660",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "7dc5151247eece86": {
    "id": "7dc5151247eece86",
@@ -12775,11 +12670,11 @@
    "state": "WA",
    "salary": "$71,136 - $95,676 per year",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-herpetofauna-species-lead---fish--wildlife-biologist-4---permanent---2026-09904-olympia-washington/5302634026",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8ea1c3328f6bdd80": {
    "id": "8ea1c3328f6bdd80",
@@ -12790,11 +12685,11 @@
    "state": "WA",
    "salary": "$86,688 - $116,544 per year",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-public-land-surveyor-4-tumwater-washington/5699413422",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0f0d776ce6943476": {
    "id": "0f0d776ce6943476",
@@ -12805,11 +12700,11 @@
    "state": "WA",
    "salary": "$4,866 - $5,240 per month",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-wildland-fire-aviation-fuel-support-truck-driver-tumwater-or-yakima-washington/1560197529",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "f3d8b8e4841acbb1": {
    "id": "f3d8b8e4841acbb1",
@@ -12820,11 +12715,11 @@
    "state": "WA",
    "salary": "$3,827 - $5,642 per month",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-wildland-fire-engine-boss-deer-park-washington/5209484128",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "aa05dba2329b020f": {
    "id": "aa05dba2329b020f",
@@ -12835,11 +12730,11 @@
    "state": "WA",
    "salary": "$3,738 - $4,980 per month",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-recreation-natural-resource-technician--battle-ground-washington/1353439958",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8f4a9531110a3045": {
    "id": "8f4a9531110a3045",
@@ -12850,11 +12745,11 @@
    "state": "OR",
    "salary": "",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-rehabilitation-intern-grants-pass-oregon/1783655568",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c8a5675e2503fc71": {
    "id": "c8a5675e2503fc71",
@@ -12865,11 +12760,11 @@
    "state": "CA",
    "salary": "$89,100 - $113,000 per year",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-uc-cooperative-extension-produce-safety-advisor-serving-monterey-san-benito-and-santa-cruz-counties-ap-26-18-santa-cruz-california/9178527452",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "d35ed14c2efa3014": {
    "id": "d35ed14c2efa3014",
@@ -12880,11 +12775,11 @@
    "state": "CA",
    "salary": "$30.42 - $40.89 per hour",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-accounting-specialist-iii-taylorsville-california/7001126269",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "c65ca52b7b1647e4": {
    "id": "c65ca52b7b1647e4",
@@ -12895,11 +12790,11 @@
    "state": "CA",
    "salary": "$28.48 per hour",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-reproductive-sciences-research-associate-i---part-time-temporary-san-diego-california/2161870222",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "64fc8e7a8e487735": {
    "id": "64fc8e7a8e487735",
@@ -12910,11 +12805,11 @@
    "state": "CA",
    "salary": "$18.26 - $21.67 per hour",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Student",
    "url": "https://www.conservationjobboard.com/job-listing-scientific-aid-jc-503670-redding-california/1526560141",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0afd4ed4db4960c0": {
    "id": "0afd4ed4db4960c0",
@@ -12925,11 +12820,11 @@
    "state": "CA",
    "salary": "$22 - $35 per hour",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-on-call-biologist-santa-rosa-california/9368231778",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "207c88936d13d9dd": {
    "id": "207c88936d13d9dd",
@@ -12940,11 +12835,11 @@
    "state": "CA",
    "salary": "$44,000 per year",
    "deadline": "",
-   "posted": "Today",
+   "posted": "Yesterday",
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-education-coordinator-statewide-california/3871270371",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "fa9c4c825fc46900": {
    "id": "fa9c4c825fc46900",
@@ -12959,7 +12854,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120570",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "0ef3f494870eeff6": {
    "id": "0ef3f494870eeff6",
@@ -12974,7 +12869,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120571",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "eb4c7f2ad77ee339": {
    "id": "eb4c7f2ad77ee339",
@@ -12989,7 +12884,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120632",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "22d3d06172be08f5": {
    "id": "22d3d06172be08f5",
@@ -13004,7 +12899,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120602",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3f628a331feffb97": {
    "id": "3f628a331feffb97",
@@ -13019,7 +12914,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120612",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "8509fbe82a49a6e5": {
    "id": "8509fbe82a49a6e5",
@@ -13034,7 +12929,7 @@
    "job_type": "",
    "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120629",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "bedb887adb254c21": {
    "id": "bedb887adb254c21",
@@ -13044,12 +12939,12 @@
    "location": "Multiple Locations - Eastern Washington, WA",
    "state": "WA",
    "salary": "$61,332.00 - $82,440.00 Annually",
-   "deadline": "Closes in 2 weeks",
-   "posted": "Posted today",
+   "deadline": "Closes in 1 week",
+   "posted": "Posted 1 day ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5533476/agriculture-land-manager-natural-resource-specialist-3-nrs3",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "96199e76c97e0a4f": {
    "id": "96199e76c97e0a4f",
@@ -13060,11 +12955,11 @@
    "state": "WA",
    "salary": "$54,204.00 - $72,900.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 1 day ago",
+   "posted": "Posted 2 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5566978/arcadia-assistant-fire-management-officer-afmo-wildland-fire-management-specia",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "6ce9836672058185": {
    "id": "6ce9836672058185",
@@ -13075,11 +12970,11 @@
    "state": "WA",
    "salary": "$102,888.00 - $119,976.00 Annually",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 1 day ago",
+   "posted": "Posted 2 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5566314/assistant-division-manager-policy-and-landowner-services-wms",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "9c02c9c74756707a": {
    "id": "9c02c9c74756707a",
@@ -13089,12 +12984,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$72,900.00 - $98,064.00 Annually",
-   "deadline": "Closes in 2 weeks",
-   "posted": "Posted today",
+   "deadline": "Closes in 1 week",
+   "posted": "Posted 1 day ago",
    "job_type": "Remote: Flexible/Hybrid",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5564119/finance-workday-lead-fiscal-analyst-5-fa5",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "737e571d4836d4f1": {
    "id": "737e571d4836d4f1",
@@ -13104,12 +12999,12 @@
    "location": "Snohomish County – Other, WA",
    "state": "WA",
    "salary": "$5,376.00 - $7,224.00 Monthly",
-   "deadline": "Closes in 6 days",
-   "posted": "Posted 1 day ago",
+   "deadline": "Closes in 5 days",
+   "posted": "Posted 2 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5567238/fish-hatchery-specialist-4-wallace-river-hatchery-permanent-2026-10026",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "679183926951fade": {
    "id": "679183926951fade",
@@ -13120,11 +13015,11 @@
    "state": "WA",
    "salary": "$3,653.00 - $4,866.00 Monthly",
    "deadline": "Closes in 1 week",
-   "posted": "Posted 1 day ago",
+   "posted": "Posted 2 days ago",
    "job_type": "Full Time - Permanent",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5566837/fish-science-technician-scientific-technician-2-career-seasonal-2026-10012",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "3984ca5cd781bb3c": {
    "id": "3984ca5cd781bb3c",
@@ -13134,12 +13029,12 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$45,924.00 - $61,332.00 Annually",
-   "deadline": "Closes in 1 month",
-   "posted": "Posted today",
+   "deadline": "Closes in 4 weeks",
+   "posted": "Posted 1 day ago",
    "job_type": "Seasonal",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5567587/helicopter-aircrew-lead-wildland-fire-management-lead-wfml",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
   },
   "5b867673a6521693": {
    "id": "5b867673a6521693",
@@ -13149,12 +13044,402 @@
    "location": "Thurston County – Olympia, WA",
    "state": "WA",
    "salary": "$45,924.00 - $67,704.00 Annually",
-   "deadline": "Closes in 1 month",
-   "posted": "Posted today",
+   "deadline": "Closes in 4 weeks",
+   "posted": "Posted 1 day ago",
    "job_type": "Seasonal",
    "url": "https://www.governmentjobs.com/careers/washington/jobs/5567350/helicopter-aircrew-technician-wildland-fire-management-supervisor-wfmsup-wfm",
    "first_seen": "2026-12-03T22:23:17Z",
-   "last_seen": "2026-12-03T22:23:17Z"
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "029c81b5396337c2": {
+   "id": "029c81b5396337c2",
+   "source": "Conservation Job Board",
+   "title": "Forest Practices Coordinator",
+   "org": "Washington State Department of Natural Resources",
+   "location": "Enumclaw, WA",
+   "state": "WA",
+   "salary": "$69,372 - $93,216 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-forest-practices-coordinator-enumclaw-washington/7137446206",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "a315d42e5fb67d02": {
+   "id": "a315d42e5fb67d02",
+   "source": "Conservation Job Board",
+   "title": "Assistant Wildland Fire Management Officer",
+   "org": "Washington State Department of Natural Resources",
+   "location": "Deer Park, WA",
+   "state": "WA",
+   "salary": "$54,204 - $72,900 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-assistant-wildland-fire-management-officer-deer-park-washington/5957564928",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "aab41a6645ecc1cd": {
+   "id": "aab41a6645ecc1cd",
+   "source": "Conservation Job Board",
+   "title": "Assistant Division Manager, Policy and Landowner Services",
+   "org": "Washington State Department of Natural Resources",
+   "location": "Olympia, WA",
+   "state": "WA",
+   "salary": "$102,888 - $119,976 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-assistant-division-manager-policy-and-landowner-services-olympia-washington/1891692720",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "81f53eeadae2a570": {
+   "id": "81f53eeadae2a570",
+   "source": "Conservation Job Board",
+   "title": "USDA-FS Forestry Research Fellow",
+   "org": "U.S. Department of Agriculture (USDA)",
+   "location": "Olympia, WA",
+   "state": "WA",
+   "salary": "Stipend $4,300.00 – $5,000.00 Monthly",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Paid Internship",
+   "url": "https://www.conservationjobboard.com/job-listing-usda-fs-forestry-research-fellow-olympia-washington/3251676515",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "67fc85de20b68020": {
+   "id": "67fc85de20b68020",
+   "source": "Conservation Job Board",
+   "title": "Agriculture Land Manager, Natural Resource Specialist",
+   "org": "Washington State Department of Natural Resources",
+   "location": "Ellensburg or Dayton, WA",
+   "state": "WA",
+   "salary": "$61,332 - $82,440 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-agriculture-land-manager-natural-resource-specialist-ellensburg-or-dayton-washington/3021051972",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "d67b3dbebf62ed84": {
+   "id": "d67b3dbebf62ed84",
+   "source": "Conservation Job Board",
+   "title": "Fisheries Technician III - Field Crew Leader",
+   "org": "Confederated Tribes of the Warm Springs Reservation of Oregon",
+   "location": "Praire City, OR",
+   "state": "OR",
+   "salary": "$48,050 - $75,912 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-fisheries-technician-iii---field-crew-leader-praire-city-oregon/9514843673",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "44b5b28cf3e7996c": {
+   "id": "44b5b28cf3e7996c",
+   "source": "Conservation Job Board",
+   "title": "Fisheries Technician II - Conservation Properties Field Crew",
+   "org": "Confederated Tribes of the Warm Springs Reservation of Oregon",
+   "location": "Prairie City, OR",
+   "state": "OR",
+   "salary": "$43,232.85 - $67,444 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-fisheries-technician-ii---conservation-properties-field-crew-prairie-city-oregon/2794928490",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "1cd2d1287d2b074c": {
+   "id": "1cd2d1287d2b074c",
+   "source": "Conservation Job Board",
+   "title": "Spotted Owl Technician - (2012)",
+   "org": "Western EcoSystems Technology (WEST)",
+   "location": "Corvallis, OR",
+   "state": "OR",
+   "salary": "$23 - $27 per hour",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Temporary",
+   "url": "https://www.conservationjobboard.com/job-listing-spotted-owl-technician---2012-corvallis-oregon/8273454202",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "a4c083116dc6c346": {
+   "id": "a4c083116dc6c346",
+   "source": "Conservation Job Board",
+   "title": "Statewide Director, UC Sustainable Agriculture Research and Education Program (AP# 26-22)",
+   "org": "University of California Agriculture and Natural Resources",
+   "location": "Davis, CA",
+   "state": "CA",
+   "salary": "$119,617 - $164,103 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-statewide-director-uc-sustainable-agriculture-research-and-education-program-ap-26-22-davis-california/8599922804",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "5b18d8b84c4d56c0": {
+   "id": "5b18d8b84c4d56c0",
+   "source": "Conservation Job Board",
+   "title": "Conservation Science Bird Banding Apprenticeships at the Palomarin Field Station",
+   "org": "Point Blue Conservation Science",
+   "location": "Bolinas, CA",
+   "state": "CA",
+   "salary": "$19.70 per hour",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Temporary",
+   "url": "https://www.conservationjobboard.com/job-listing-conservation-science-bird-banding-apprenticeships-at-the-palomarin-field-station-bolinas-california/6515315133",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "94bc260fbfa49440": {
+   "id": "94bc260fbfa49440",
+   "source": "Conservation Job Board",
+   "title": "Senior Park Aide - Western Snowy Plover Monitor and Habitat Restoration Technician",
+   "org": "California State Parks",
+   "location": "Morro Bay, CA",
+   "state": "CA",
+   "salary": "$20.90 - $25.15 per hour",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Temporary",
+   "url": "https://www.conservationjobboard.com/job-listing-senior-park-aide---western-snowy-plover-monitor-and-habitat-restoration-technician-morro-bay-california/4863950706",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "21eda4b5bf957362": {
+   "id": "21eda4b5bf957362",
+   "source": "Conservation Job Board",
+   "title": "Forestry Aide (Snowy Plover and Least Tern Monitor)",
+   "org": "California State Parks",
+   "location": "Oceano, CA",
+   "state": "CA",
+   "salary": "$21.60 per hour",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Temporary",
+   "url": "https://www.conservationjobboard.com/job-listing-forestry-aide-snowy-plover-and-least-tern-monitor-oceano-california/3037542071",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "df2473c04a6b38ed": {
+   "id": "df2473c04a6b38ed",
+   "source": "Conservation Job Board",
+   "title": "Supervising Water Resource Control Engineer (Supervisory) (JC-541556)",
+   "org": "California State Water Resources Control Board",
+   "location": "Glendale, CA",
+   "state": "CA",
+   "salary": "$12,562 - $15,724 per month",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-supervising-water-resource-control-engineer-supervisory-jc-541556-glendale-california/6988266632",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "61e3ed215a325075": {
+   "id": "61e3ed215a325075",
+   "source": "Conservation Job Board",
+   "title": "Water Resource Control Engineer (JC-541476)",
+   "org": "California State Water Resources Control Board",
+   "location": "Palm Desert, CA",
+   "state": "CA",
+   "salary": "$6,488 - $12,152 per month",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-jc-541476-palm-desert-california/3675867987",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "ee5b1d580cc652e0": {
+   "id": "ee5b1d580cc652e0",
+   "source": "Conservation Job Board",
+   "title": "Senior Human Resources Business Partner - CSWH",
+   "org": "San Diego Zoo Wildlife Alliance",
+   "location": "San Diego, CA",
+   "state": "CA",
+   "salary": "$130,421 - $146,724 per year",
+   "deadline": "",
+   "posted": "Today",
+   "job_type": "Permanent",
+   "url": "https://www.conservationjobboard.com/job-listing-senior-human-resources-business-partner---cswh-san-diego-california/8120524998",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "58ebcf6d035f7bc4": {
+   "id": "58ebcf6d035f7bc4",
+   "source": "TAMU Job Board",
+   "title": "Public Land Surveyor 4",
+   "org": "Washington State Department of Natural Resources  (State)",
+   "location": "Tumwater, Washington",
+   "state": "WA",
+   "salary": "$86,688 to $116,544 per year",
+   "deadline": "12/30/2026",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120592",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "470a3058d7fdca8b": {
+   "id": "470a3058d7fdca8b",
+   "source": "TAMU Job Board",
+   "title": "Historical Landscape Architect – AmeriCorps",
+   "org": "Stewards Individual Placements (Private)",
+   "location": "909 First Ave., Seattle, WA 98104 (Washington)",
+   "state": "WA",
+   "salary": "$900 per week",
+   "deadline": "12/21/2026",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120586",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "a23e87d0d219da68": {
+   "id": "a23e87d0d219da68",
+   "source": "TAMU Job Board",
+   "title": "Forest Practices Coordinator",
+   "org": "Washington State Department of Natural Resources  (State)",
+   "location": "Enumclaw, Washington",
+   "state": "WA",
+   "salary": "$69,372 to $93,216 per year",
+   "deadline": "12/16/2026",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120638",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "1552eea6023834b9": {
+   "id": "1552eea6023834b9",
+   "source": "TAMU Job Board",
+   "title": "LTE Assistant Public Lands Specialist",
+   "org": "Wisconsin Department of Natural Resources (State)",
+   "location": "multiple | remote work allowed",
+   "state": "CA",
+   "salary": "starting at $21.70 per hour",
+   "deadline": "12/09/2026",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120590",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "bbfb40f757543ada": {
+   "id": "bbfb40f757543ada",
+   "source": "TAMU Job Board",
+   "title": "Forestry Aide (Snowy Plover and Least Tern Monitor)",
+   "org": "California State Parks (State)",
+   "location": "Oceano, California",
+   "state": "CA",
+   "salary": "$21.60 to $26.71 per hour",
+   "deadline": "01/15/2027",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=100858",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "0a82b5cfcc350f4c": {
+   "id": "0a82b5cfcc350f4c",
+   "source": "TAMU Job Board",
+   "title": "UCI Masters in Conservation and Restoration Science Program",
+   "org": "University of California Irvine (State)",
+   "location": "Irvine, California",
+   "state": "CA",
+   "salary": "none",
+   "deadline": "04/01/2027",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=99813",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "d01d585495da4cde": {
+   "id": "d01d585495da4cde",
+   "source": "TAMU Job Board",
+   "title": "Wildlife Biologist California",
+   "org": "Sentinel Science (Private)",
+   "location": "California",
+   "state": "CA",
+   "salary": "$24 to $45 per hour",
+   "deadline": "01/31/2027",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120623",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "f9ee9d3a734d0cbf": {
+   "id": "f9ee9d3a734d0cbf",
+   "source": "TAMU Job Board",
+   "title": "Wildlife Crew Lead",
+   "org": "The Watershed Research and Training Center (Private)",
+   "location": "multiple",
+   "state": "CA",
+   "salary": "$24.75 to $26.75 per hour",
+   "deadline": "03/31/2027",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120624",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "6289cf310a116645": {
+   "id": "6289cf310a116645",
+   "source": "TAMU Job Board",
+   "title": "Conservation Science Bird Banding Apprenticeships at the Palomarin Field Station",
+   "org": "Point Blue Conservation Science (Private)",
+   "location": "999 Mesa Rd (Bolinas, California)",
+   "state": "CA",
+   "salary": "$19.70 per hour",
+   "deadline": "12/10/2026",
+   "posted": "12/03/2026",
+   "job_type": "",
+   "url": "https://jobs.rwfm.tamu.edu/view-job/?id=120635",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "8f5568348622d0d9": {
+   "id": "8f5568348622d0d9",
+   "source": "WA State Gov Jobs",
+   "title": "Fiscal Analyst 1 - Three (3) Positions - Non-Permanent - 2026-10064",
+   "org": "Dept. of Fish and Wildlife",
+   "location": "Thurston County – Olympia, WA",
+   "state": "WA",
+   "salary": "$4,108.00 - $5,506.00 Monthly",
+   "deadline": "Closes in 6 days",
+   "posted": "Posted 1 day ago",
+   "job_type": "Remote: Flexible/Hybrid",
+   "url": "https://www.governmentjobs.com/careers/washington/jobs/5568837/fiscal-analyst-1-three-3-positions-non-permanent-2026-10064",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
+  },
+  "34eccdc1b2191bee": {
+   "id": "34eccdc1b2191bee",
+   "source": "WA State Gov Jobs",
+   "title": "Fish Hatchery Specialist 2 (In-Training) - Naselle River Hatchery - Permanent - 2026-10077",
+   "org": "Dept. of Fish and Wildlife",
+   "location": "Pacific County – Naselle, WA",
+   "state": "WA",
+   "salary": "$3,653.00 - $5,376.00 Monthly",
+   "deadline": "Closes in 6 days",
+   "posted": "Posted 1 day ago",
+   "job_type": "Full Time - Permanent",
+   "url": "https://www.governmentjobs.com/careers/washington/jobs/5569172/fish-hatchery-specialist-2-in-training-naselle-river-hatchery-permanent-2",
+   "first_seen": "2026-12-04T11:43:31Z",
+   "last_seen": "2026-12-04T11:43:31Z"
   }
  }
 }
