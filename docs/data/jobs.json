@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T18:10:57Z",
+ "updated": "2026-12-21T02:47:23Z",
  "jobs": {
   "6739d3ac62d82ba8": {
    "id": "6739d3ac62d82ba8",
    "source": "Conservation Job Board",
-   "title": "Career-Ready GIS Skills for Conservation",
+   "title": "Make Maps That Matter with GIS",
    "org": "Penn State World Campus",
    "location": "100% Online",
    "state": "CA",
@@ -14,7 +14,7 @@
    "job_type": "",
    "url": "https://www.worldcampus.psu.edu/penn-state-online-geospatial-programs",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "574f3d66c128a7c7": {
    "id": "574f3d66c128a7c7",
@@ -22,14 +22,14 @@
    "title": "Master of Environmental Management – Online Degree",
    "org": "University of Connecticut",
    "location": "100% Online Study",
-   "state": "WA",
+   "state": "CA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://meem.uconn.edu/",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1e80132c54a367f9": {
    "id": "1e80132c54a367f9",
@@ -49,7 +49,7 @@
   "8c1043d34dfecccc": {
    "id": "8c1043d34dfecccc",
    "source": "Conservation Job Board",
-   "title": "Master of Natural Resources",
+   "title": "Advance Your Career in Natural Resources",
    "org": "Virginia Tech",
    "location": "Online & Hybrid",
    "state": "CA",
@@ -59,7 +59,7 @@
    "job_type": "",
    "url": "https://cligs.vt.edu/virginia-tech-master-of-natural-resources.html",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "4c705901407f007c": {
    "id": "4c705901407f007c",
@@ -67,14 +67,14 @@
    "title": "MS in Environmental Studies",
    "org": "Antioch University",
    "location": "100% Online, On-Campus or Low-Residency",
-   "state": "OR",
+   "state": "CA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://at.antioch.edu/cjb-mses",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T02:28:55Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "7b6f76217de230c9": {
    "id": "7b6f76217de230c9",
@@ -82,14 +82,14 @@
    "title": "Conservation Biology Master’s Program",
    "org": "Antioch University",
    "location": "100% Online, On-Campus or Low-Residency",
-   "state": "WA",
+   "state": "OR",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://at.antioch.edu/cjb-cbmp",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-19T02:46:55Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "15bba23edef3e1ed": {
    "id": "15bba23edef3e1ed",
@@ -119,7 +119,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-district-forester-burney-forestry-district-burney-california/6120204936",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "3facdc15308662b7": {
    "id": "3facdc15308662b7",
@@ -134,22 +134,22 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-education-instructor-running-springs-california/3776022738",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9229a48dc8002d95": {
    "id": "9229a48dc8002d95",
    "source": "Conservation Job Board",
-   "title": "Protect What Matters Most",
+   "title": "Online Degrees in Sustainability",
    "org": "Penn State World Campus",
    "location": "Online",
-   "state": "CA",
+   "state": "OR",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://www.worldcampus.psu.edu/penn-state-online-energy-and-sustainability-studies-portfolio",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "015d418ca42d7ca4": {
    "id": "015d418ca42d7ca4",
@@ -164,22 +164,22 @@
    "job_type": "",
    "url": "https://at.antioch.edu/cjb-msescb",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "fb7a2c0984b819cc": {
    "id": "fb7a2c0984b819cc",
    "source": "Conservation Job Board",
-   "title": "Introduction to River Restoration Certification",
+   "title": "River Restoration Certification",
    "org": "Portland State University Environmental Professional Program",
-   "location": "Online",
-   "state": "CA",
+   "location": "Hybrid Online and Portland, Oregon",
+   "state": "WA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://www.pdx.edu/earth-environment-society/certificates-environmental-professional-program",
    "first_seen": "2026-08-24T21:07:17Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c0abc0cbfd49e2ac": {
    "id": "c0abc0cbfd49e2ac",
@@ -502,14 +502,14 @@
    "title": "Geographic Information Systems Courses for Students and Professionals",
    "org": "Center for Wildlife Studies",
    "location": "Online",
-   "state": "CA",
+   "state": "WA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://www.centerforwildlifestudies.org/courses/geographic-information-science",
    "first_seen": "2026-08-25T00:26:44Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "950ce94371ff76b1": {
    "id": "950ce94371ff76b1",
@@ -532,14 +532,14 @@
    "title": "Wildlife Research & Management Courses for Students and Professionals",
    "org": "Center for Wildlife Studies",
    "location": "Online",
-   "state": "WA",
+   "state": "CA",
    "salary": "",
    "deadline": "",
    "posted": "",
    "job_type": "",
    "url": "https://www.centerforwildlifestudies.org/courses/research-conservation- management-methods",
    "first_seen": "2026-08-25T14:48:08Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e1dc6a345a8e67f3": {
    "id": "e1dc6a345a8e67f3",
@@ -554,7 +554,7 @@
    "job_type": "",
    "url": "https://uwex.wisconsin.edu/biodiversity-conservation-and-management/request-info/get-bcm-guide/",
    "first_seen": "2026-08-26T00:27:58Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "dded2c26c58b74a1": {
    "id": "dded2c26c58b74a1",
@@ -734,7 +734,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-district-forester-lassen-forestry-district-anderson-california/8500404001",
    "first_seen": "2026-09-22T17:59:26Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "f812473cb7f59efd": {
    "id": "f812473cb7f59efd",
@@ -2879,7 +2879,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-conifer-nursery-intern-conifer-nursery--seed-center-grenada-california/3601434251",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a73a1a612da638b3": {
    "id": "a73a1a612da638b3",
@@ -2909,7 +2909,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-intern-multiple-districts-anderson-california/3462781607",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a593fbbce1e8d049": {
    "id": "a593fbbce1e8d049",
@@ -2939,7 +2939,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-reforestation-intern-weaverville-district-weaverville-california/7172890860",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "88f8138b95d4982d": {
    "id": "88f8138b95d4982d",
@@ -2954,7 +2954,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-research-intern-forestry-anderson-california/4548425817",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "8e0733c0f8583c8f": {
    "id": "8e0733c0f8583c8f",
@@ -3014,7 +3014,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-intern-anderson-weaverville-or-westwood-anderson-california/7044586480",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1b05f22081074b58": {
    "id": "1b05f22081074b58",
@@ -3029,7 +3029,7 @@
    "job_type": "",
    "url": "https://www.uidaho.edu/academics/degree-finder/natural-resources-environmental-ed-sci-communication-mnr",
    "first_seen": "2026-11-06T20:16:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1c208dfb187a8a08": {
    "id": "1c208dfb187a8a08",
@@ -3944,7 +3944,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-district-forester-roseburg-forestry-district-roseburg-oregon/9419594774",
    "first_seen": "2026-11-12T21:20:31Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a5656234832fdf20": {
    "id": "a5656234832fdf20",
@@ -4364,7 +4364,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-botanist-aide-anderson-california/1962948582",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b1c36ac880a65fc0": {
    "id": "b1c36ac880a65fc0",
@@ -4394,7 +4394,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-aide---seasonal-anderson-california/6663211324",
    "first_seen": "2026-11-13T20:47:20Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6d565601bc5aabe2": {
    "id": "6d565601bc5aabe2",
@@ -6449,7 +6449,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-institutional-engagement-intern-palo-alto-california/3169352644",
    "first_seen": "2026-11-20T21:42:07Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "84de3826c204d2b0": {
    "id": "84de3826c204d2b0",
@@ -6854,7 +6854,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---south-puget-sound-puyallup-washington/8650866553",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e958420c07896277": {
    "id": "e958420c07896277",
@@ -6869,7 +6869,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---darrington-ranger-district-darrington--verlot-washington/4203113064",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6ea7836dfc886451": {
    "id": "6ea7836dfc886451",
@@ -6884,7 +6884,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader-pro-crew-north-bend-washington/9728412380",
    "first_seen": "2026-11-24T01:30:25Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "27f73be9eec93d3d": {
    "id": "27f73be9eec93d3d",
@@ -7259,7 +7259,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-assistant-trail-crew-leader---pro-crew-north-bend-washington/6274678085",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "197a7173d41ae3d6": {
    "id": "197a7173d41ae3d6",
@@ -7274,7 +7274,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader-backcountry-response-teams-north-bend-washington/2198511844",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "2148da91f7ef3e31": {
    "id": "2148da91f7ef3e31",
@@ -7289,7 +7289,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-leader---central-washington-cle-elum-washington/6464059538",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1bd579e08402d2f1": {
    "id": "1bd579e08402d2f1",
@@ -7304,7 +7304,7 @@
    "job_type": "AmeriCorps",
    "url": "https://www.conservationjobboard.com/job-listing-hydropower-assistance-program-fellow---americorps-nps-seattle-office-909-first-avenue-seattle-wa-98104-washington/2569638441",
    "first_seen": "2026-11-24T23:24:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "46db92944ca9bd83": {
    "id": "46db92944ca9bd83",
@@ -7829,7 +7829,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-plastic-free-waters-campaign-associate-portland-oregon/5888966653",
    "first_seen": "2026-11-27T22:31:46Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "52b18fdcf9469311": {
    "id": "52b18fdcf9469311",
@@ -8294,7 +8294,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-hr-operations--governance-manager-portland-oregon/3178875157",
    "first_seen": "2026-12-01T12:26:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "545cb41f193556bd": {
    "id": "545cb41f193556bd",
@@ -9134,7 +9134,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-uc-cooperative-extension-produce-safety-advisor-serving-monterey-san-benito-and-santa-cruz-counties-ap-26-18-santa-cruz-california/9178527452",
    "first_seen": "2026-12-03T16:21:01Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "d35ed14c2efa3014": {
    "id": "d35ed14c2efa3014",
@@ -9554,7 +9554,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-statewide-director-uc-sustainable-agriculture-research-and-education-program-ap-26-22-davis-california/8599922804",
    "first_seen": "2026-12-04T11:43:31Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "5b18d8b84c4d56c0": {
    "id": "5b18d8b84c4d56c0",
@@ -10079,7 +10079,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-school-program-educator-portland-oregon/1228048257",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1052ca3f95d74a40": {
    "id": "1052ca3f95d74a40",
@@ -10094,7 +10094,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-willamette-valley-pollinator-research-crew-lead-corvallis-oregon/5669545555",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "d8a07b0bff63bb25": {
    "id": "d8a07b0bff63bb25",
@@ -10109,7 +10109,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-conservation-research-crew-lead-corvallis-oregon/9236015921",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "83bc45bbf851bbec": {
    "id": "83bc45bbf851bbec",
@@ -10124,7 +10124,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-sustainable-food-campaign-associate-portland-oregon/3580651246",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "14d2a5db026dd700": {
    "id": "14d2a5db026dd700",
@@ -10139,7 +10139,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-willamette-valley-pollinator-research-technician-corvallis-oregon/9527609719",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "97bfa4b79715ee96": {
    "id": "97bfa4b79715ee96",
@@ -10154,7 +10154,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-conservation-research-technician-corvallis-oregon/8779023925",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "979744066c09cf56": {
    "id": "979744066c09cf56",
@@ -10169,7 +10169,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-administrative-assistant-healdsburg-california/6680692309",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c5e913ee54699d01": {
    "id": "c5e913ee54699d01",
@@ -10199,7 +10199,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-principal-water-resource-control-engineer-jc-541243-sacramento-california/8658359599",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "ff930733cad80d36": {
    "id": "ff930733cad80d36",
@@ -10214,7 +10214,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-stewardship-technician-monterey-california/8933782007",
    "first_seen": "2026-12-08T03:23:16Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e985891e67eb29b4": {
    "id": "e985891e67eb29b4",
@@ -10469,7 +10469,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-community-organizer-seattle-washington/4729803805",
    "first_seen": "2026-12-09T00:33:56Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0909fc99b2a36d11": {
    "id": "0909fc99b2a36d11",
@@ -10484,7 +10484,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-education-and-outreach-assistant-elma-washington/8552093353",
    "first_seen": "2026-12-09T00:33:56Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e59ab474a231e1db": {
    "id": "e59ab474a231e1db",
@@ -10499,7 +10499,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-urban-programs-educator-woodinville-washington/8310319271",
    "first_seen": "2026-12-09T00:33:56Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "913e9cdab863a6e7": {
    "id": "913e9cdab863a6e7",
@@ -10529,7 +10529,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-holistic-management--conservation-ranching---ranch-hand-position-montague-california/3710688967",
    "first_seen": "2026-12-09T00:33:56Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a3eed9f36a616249": {
    "id": "a3eed9f36a616249",
@@ -10544,7 +10544,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-volunteer-coordinator-san-diego-california/6768975659",
    "first_seen": "2026-12-09T00:33:56Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e488e32ce45b45c8": {
    "id": "e488e32ce45b45c8",
@@ -10649,7 +10649,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-science-and-engineering-unit-supervisor-environmental-engineer-5-richalnd-washington/6181047112",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "5414af25b623bf74": {
    "id": "5414af25b623bf74",
@@ -10664,7 +10664,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-fish-technician-iii-2positions--frm-twisp--open-until-filled-twisp-washington/9074624513",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "39fce2ecea2b5f8f": {
    "id": "39fce2ecea2b5f8f",
@@ -10679,7 +10679,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-program-coordinator-port-townsend-washington/5352998489",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "92199c105003eec2": {
    "id": "92199c105003eec2",
@@ -10694,7 +10694,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-controller-olympia-washington/4018975624",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "44df7c3f54df45e9": {
    "id": "44df7c3f54df45e9",
@@ -10709,7 +10709,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-administrative-services-assistant-stayon-oregon/9084161768",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "46621a3a1bf3e13e": {
    "id": "46621a3a1bf3e13e",
@@ -10724,7 +10724,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-beaver-habitat-internship-bend-oregon/8620295922",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "50514225a99e25ec": {
    "id": "50514225a99e25ec",
@@ -10739,7 +10739,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-educator-intern-bend-oregon/8555775117",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b35405821b875f40": {
    "id": "b35405821b875f40",
@@ -10754,7 +10754,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-communications-intern-talent-oregon/2026395360",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "76d5fd5ef4ced8bf": {
    "id": "76d5fd5ef4ced8bf",
@@ -10769,7 +10769,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-rehabilitation-intern-springsummer-bend-oregon/7558160452",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "00ee34dd27b7826f": {
    "id": "00ee34dd27b7826f",
@@ -10784,7 +10784,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-position---forest-stewardship-crew-lead-enterprise-oregon/4374584706",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "bb46b53ed0f1fb03": {
    "id": "bb46b53ed0f1fb03",
@@ -10799,7 +10799,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-rehabilitation-intern-fallwinter-bend-oregon/5969576988",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "7d09d65973673105": {
    "id": "7d09d65973673105",
@@ -10814,7 +10814,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forest-stewardship-crew-member-enterprise-oregon/6459907618",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "66e184ef8ac495ae": {
    "id": "66e184ef8ac495ae",
@@ -10829,7 +10829,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-communications--storytelling-manager-portland-oregon/6632162885",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9a72dd71e7ed3d15": {
    "id": "9a72dd71e7ed3d15",
@@ -10844,7 +10844,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-hotline--rescue-coordination-internship-bend-oregon/2528125444",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "dbcd23061c3505c1": {
    "id": "dbcd23061c3505c1",
@@ -10859,7 +10859,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-services-intern-bend-oregon/2516301297",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a4f91348f0a81eba": {
    "id": "a4f91348f0a81eba",
@@ -10874,7 +10874,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-senior-biologist---stream-maintenance-program-san-jose-california/1357668718",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "88fb68901c2b5e47": {
    "id": "88fb68901c2b5e47",
@@ -10889,7 +10889,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-agronomy-advisor-ap-23-09-yreka-california/9308995846",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "618d6431170a3946": {
    "id": "618d6431170a3946",
@@ -10904,7 +10904,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-los-angeles-california/6424965812",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "f2a2587a039c86e6": {
    "id": "f2a2587a039c86e6",
@@ -10919,7 +10919,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-palm-desert-california/2864230809",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6c11a95e3c65ea14": {
    "id": "6c11a95e3c65ea14",
@@ -10934,7 +10934,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-avian-predator-biologist-coastal-san-luis-obispo-county-california/8107825512",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "d167d571363e6443": {
    "id": "d167d571363e6443",
@@ -10949,7 +10949,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-conservation-genetics-research-associate-i---temporary-escodido-california/3363874053",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a559dee2eb3c6e7e": {
    "id": "a559dee2eb3c6e7e",
@@ -10964,7 +10964,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-terns-and-plovers-research-associate-i---seasonal-san-diego-california/9559587325",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "40b655e85f5332a0": {
    "id": "40b655e85f5332a0",
@@ -10979,7 +10979,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-terns-and-plovers-research-assistant-i---seasonal-san-diego-california/3470376157",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "46f75ad13400d5fc": {
    "id": "46f75ad13400d5fc",
@@ -10994,7 +10994,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-conservation-campaign-associate-oakland-california/2015921378",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "56d0ec26a298b914": {
    "id": "56d0ec26a298b914",
@@ -11009,7 +11009,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-community-organizer-oakland-california/5920586521",
    "first_seen": "2026-12-10T04:56:22Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "05f20b4550fbc027": {
    "id": "05f20b4550fbc027",
@@ -11144,7 +11144,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-volunteer-specialist-issaquah-washington/3220032544",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "23f6a51979378a78": {
    "id": "23f6a51979378a78",
@@ -11159,7 +11159,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-restoration-crew-member-issaquah-washington/1338202371",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "af3b5791b774628a": {
    "id": "af3b5791b774628a",
@@ -11174,7 +11174,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-lead-recreation-specialist-and-team-member-positions-issaquah-washington/5335600476",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9bb9881a40b685fd": {
    "id": "9bb9881a40b685fd",
@@ -11189,7 +11189,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-educator-issaquah-washington/5829791305",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b0b3066fafb78d8e": {
    "id": "b0b3066fafb78d8e",
@@ -11204,7 +11204,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-fisheries-biologist-2-port-orchard-washington/7521065886",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e5359b4b57a5dd89": {
    "id": "e5359b4b57a5dd89",
@@ -11219,7 +11219,7 @@
    "job_type": "AmeriCorps",
    "url": "https://www.conservationjobboard.com/job-listing-pacific-northwest-community-focused-outdoor-recreation-and-conservation-fellow--americorps-seattle-washington/5643164815",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e8a816d6bf223820": {
    "id": "e8a816d6bf223820",
@@ -11234,7 +11234,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-ecological-restoration-design-internship-hood-river-oregon/1000771835",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "7ee17e83c2ede230": {
    "id": "7ee17e83c2ede230",
@@ -11249,7 +11249,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-technician-zenia-california/5090464950",
    "first_seen": "2026-12-11T06:59:34Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "f8d0dc45ff68aea7": {
    "id": "f8d0dc45ff68aea7",
@@ -11879,7 +11879,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-wildland-fire-helicopter-aircrew-technician-tumwater-washington/9634887395",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9567771ceaa6c165": {
    "id": "9567771ceaa6c165",
@@ -11894,7 +11894,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildland-fire-helicopter-aircrew-lead-tumwater-washington/9088459710",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "77b7a43f63302880": {
    "id": "77b7a43f63302880",
@@ -11909,7 +11909,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-senior-design-engineer-civil-engineer-4-olympia-washington/2041190092",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "919015a0db3a96dd": {
    "id": "919015a0db3a96dd",
@@ -11924,7 +11924,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-youth-programs-educator-port-townsend-washington/4840910928",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "48be95d554afac22": {
    "id": "48be95d554afac22",
@@ -11939,7 +11939,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-youth-programs-educator--spring-port-townsend-washington/6918965304",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "19dc82886c304a2c": {
    "id": "19dc82886c304a2c",
@@ -11954,7 +11954,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-camps-outdoor-site-lead-seattle-washington/2099915161",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "88aff4002468582c": {
    "id": "88aff4002468582c",
@@ -11969,7 +11969,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-camps-aide-seattle-washington/7621217526",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9da864861fd6bf07": {
    "id": "9da864861fd6bf07",
@@ -11984,7 +11984,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forest-crew-supervisor--correctional-facility-forks-washington/2244843306",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "3d73c31f069b5096": {
    "id": "3d73c31f069b5096",
@@ -11999,7 +11999,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-camps-outdoor-lead-educator-seattle-washington/4598771348",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "45a77944e4fd131a": {
    "id": "45a77944e4fd131a",
@@ -12014,7 +12014,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-program-leader-eugene-oregon/2943637179",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c17f3d3a92b4e68d": {
    "id": "c17f3d3a92b4e68d",
@@ -12029,7 +12029,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-operations-and-policy-analyst-2-opa-2---two-positions-portland-harbor-records-coordinator--records-and-policy-analyst-salem-oregon/4298764221",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "5f4eafecfacd8cf7": {
    "id": "5f4eafecfacd8cf7",
@@ -12044,7 +12044,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-science-instructor-klamath-falls-oregon/4934744322",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "d9a0c90d38739e4e": {
    "id": "d9a0c90d38739e4e",
@@ -12059,7 +12059,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-biological-science-technician-burns-oregon/8655861201",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9077ea9fe52d2e18": {
    "id": "9077ea9fe52d2e18",
@@ -12074,7 +12074,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-education-naturalist-scotts-valley-california/3535878009",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "8b7b825967cf806d": {
    "id": "8b7b825967cf806d",
@@ -12089,7 +12089,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-defensible-space-specialist-truckee-california/1844816911",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "ecce96eb8c5c266d": {
    "id": "ecce96eb8c5c266d",
@@ -12104,7 +12104,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-jc-542311-lod-angeles-california/5323631689",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "cc8a6541ab43bd86": {
    "id": "cc8a6541ab43bd86",
@@ -12119,7 +12119,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-geospatial-vegetation-data-scientist-davis-california/7628893998",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1df828e9ba8f28f8": {
    "id": "1df828e9ba8f28f8",
@@ -12134,7 +12134,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-jc-542058-oakland-california/8246985693",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "593685137399c716": {
    "id": "593685137399c716",
@@ -12149,7 +12149,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-supervisor-i-jc-542185-sacramento-california/9140832172",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "323d9d98aa0cb266": {
    "id": "323d9d98aa0cb266",
@@ -12164,7 +12164,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-high-sierra-associate-logistics-manager-midpines-california/7894891641",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "052080e35d7d02d7": {
    "id": "052080e35d7d02d7",
@@ -12179,7 +12179,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-education-naturalist-mountain-center-california/5703992102",
    "first_seen": "2026-12-11T12:23:29Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0d70c2da636ebb1a": {
    "id": "0d70c2da636ebb1a",
@@ -12404,7 +12404,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-2027-wilderness-conservation-corps-internship-ashland-oregon/1884357413",
    "first_seen": "2026-12-14T11:06:33Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "29bb709edc89e678": {
    "id": "29bb709edc89e678",
@@ -12419,7 +12419,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-paleo-assistant-nps-john-day-fossil-beds-national-monument-kimberly-oregon/4878502900",
    "first_seen": "2026-12-14T11:06:33Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "d0e09e8557413bf8": {
    "id": "d0e09e8557413bf8",
@@ -12434,7 +12434,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-retreat-specialist-running-springs-california/7513711204",
    "first_seen": "2026-12-14T11:06:33Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "860178e15b83af36": {
    "id": "860178e15b83af36",
@@ -12464,7 +12464,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-development-coordinator-santa-monica-california/3327974814",
    "first_seen": "2026-12-14T11:06:33Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "32b57e74e05c7046": {
    "id": "32b57e74e05c7046",
@@ -12479,7 +12479,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-avian-agroecology-field-technician-fresno-california/6773790075",
    "first_seen": "2026-12-14T11:06:33Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b2a845f9ea32d922": {
    "id": "b2a845f9ea32d922",
@@ -12494,7 +12494,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-field-organizer-san-francisco-california/7860372415",
    "first_seen": "2026-12-14T11:06:33Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0bab7c7119802ee7": {
    "id": "0bab7c7119802ee7",
@@ -12539,7 +12539,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-natural-resource-specialist-ii---farm-planner-waterville-washington/8888888194",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "64b271354b02e1fe": {
    "id": "64b271354b02e1fe",
@@ -12554,7 +12554,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-stewardship-associate-bainbridge-island-washington/5517031104",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "61e516accfe05acf": {
    "id": "61e516accfe05acf",
@@ -12569,7 +12569,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-campaign-canvass-director-seattle-washington/8770080153",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "afbf27bc2e3a523b": {
    "id": "afbf27bc2e3a523b",
@@ -12584,7 +12584,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-basecamp-manager-bothell-washington/8651995111",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "45ecbce4986838c0": {
    "id": "45ecbce4986838c0",
@@ -12599,7 +12599,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wilderness-program-guide-bothell-washington/9113497222",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b1a32a431c78d1a7": {
    "id": "b1a32a431c78d1a7",
@@ -12629,7 +12629,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-basecamp-intern-bothell-washington/4127956377",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9f7187a1893f38ef": {
    "id": "9f7187a1893f38ef",
@@ -12644,7 +12644,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-wilderness-program-apprentice-bothell-washington/1914134992",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "72d35178ad5a890c": {
    "id": "72d35178ad5a890c",
@@ -12659,7 +12659,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-biological-science-technician-plush-oregon/8326811619",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "674b2356e3a8ca52": {
    "id": "674b2356e3a8ca52",
@@ -12674,7 +12674,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-klamath-basin-archeologist-klamath-falls-oregon/3459236934",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "189250a7ec4327a7": {
    "id": "189250a7ec4327a7",
@@ -12689,7 +12689,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-field-organizer-portland-oregon/3587827647",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "57856305904474e5": {
    "id": "57856305904474e5",
@@ -12704,7 +12704,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-restoration-program-coordinator-portland-oregon/3924666521",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "ae855121a4a0020f": {
    "id": "ae855121a4a0020f",
@@ -12719,7 +12719,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-fishery-biologist-1--tagging-trailer-operator-red-bluff-california/2197894370",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6ee2d28d2f5c0fea": {
    "id": "6ee2d28d2f5c0fea",
@@ -12734,7 +12734,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-542661-sacramento-california/9179777659",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "aa83237fe09a4af3": {
    "id": "aa83237fe09a4af3",
@@ -12749,7 +12749,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-fisheries-technician-1--tagging-trailer-assistant-red-bluff-california/9993030654",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "34e43cca056e2592": {
    "id": "34e43cca056e2592",
@@ -12764,7 +12764,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-541813-sacramento-california/3773371218",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6b5ec05e612b0635": {
    "id": "6b5ec05e612b0635",
@@ -12779,7 +12779,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-chief-information-officer-cea-jc-542557-sacramento-california/6086509018",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "bf7cd603709108b1": {
    "id": "bf7cd603709108b1",
@@ -12794,7 +12794,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-direct-install-implementation-unit-supervisor-sacramento-ca-usa-california/8287007924",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0fc9f16b4e20d08b": {
    "id": "0fc9f16b4e20d08b",
@@ -12809,7 +12809,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-full-time-plantwetland-ecologist-petaluma-california/2140347740",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a1fc9e99c83522fe": {
    "id": "a1fc9e99c83522fe",
@@ -12824,7 +12824,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-information-technology-specialist-i-jc-542795-los-angeles-california/6441255265",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "34d9e8e339364b52": {
    "id": "34d9e8e339364b52",
@@ -12839,7 +12839,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-los-angeles-california/9726200365",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "434c385d12aeb6f5": {
    "id": "434c385d12aeb6f5",
@@ -12854,7 +12854,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-biodiversity-in-urban-gardens-senior-coordinator-hybrid-sacramento-california/5523241967",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9b4206e076538d30": {
    "id": "9b4206e076538d30",
@@ -12869,7 +12869,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-campaign-canvass-director-santa-cruz-california/4425733049",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c2d9151ead979e15": {
    "id": "c2d9151ead979e15",
@@ -12884,7 +12884,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-project-manager-barstow-california/4784153721",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c051f2dc12f60409": {
    "id": "c051f2dc12f60409",
@@ -12899,7 +12899,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forest-resource-assistant-georgetown-california/1309154180",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "deaf72d1cc55c711": {
    "id": "deaf72d1cc55c711",
@@ -12914,7 +12914,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-palm-desert-california/2243971142",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6bd32efbe9303c0b": {
    "id": "6bd32efbe9303c0b",
@@ -12929,7 +12929,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-senior-forestry-resource-assistant-georgetown-california/7221377490",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "2815fe0826b73b9d": {
    "id": "2815fe0826b73b9d",
@@ -12944,7 +12944,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-glendale-california/8981760750",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "db6f4063c607d95b": {
    "id": "db6f4063c607d95b",
@@ -12959,7 +12959,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-biologist-sacramento-california/4106573987",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e693653109a09940": {
    "id": "e693653109a09940",
@@ -12974,7 +12974,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-sacramento-california/7857688275",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "137d6f19ea3c9682": {
    "id": "137d6f19ea3c9682",
@@ -12989,7 +12989,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-san-luis-obispo-california/1085132310",
    "first_seen": "2026-12-15T11:14:00Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "302bfd5aeec0867d": {
    "id": "302bfd5aeec0867d",
@@ -13004,7 +13004,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-biological-science-technicians-invasive-species-oregon-coast-nwrs-invasive-plant-control-technicians-2-positions-oregon-coast-oregon/2996835968",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "1b3c5298f105e451": {
    "id": "1b3c5298f105e451",
@@ -13019,7 +13019,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-range-ecology-technician-burns-oregon/3895459260",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "d1708d12365474ef": {
    "id": "d1708d12365474ef",
@@ -13034,7 +13034,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-biological-science-technicians-habitat-oregon-islands-national-wildlife-refuge-bandon-oregon/2510902455",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "81f28396b23fd088": {
    "id": "81f28396b23fd088",
@@ -13049,7 +13049,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-biological-science-technician-habitat-oregon-coast-nwr-complex-1-position-north-coast-cloverdale-oregon/4335141666",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "4ecdea7772d30c04": {
    "id": "4ecdea7772d30c04",
@@ -13064,7 +13064,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-technician-summer-help-chester-california/8326538129",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "481a9a346e8550d7": {
    "id": "481a9a346e8550d7",
@@ -13079,7 +13079,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-technician-seasonal-chester-california/1250071525",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b6e32f92c4ebeb4a": {
    "id": "b6e32f92c4ebeb4a",
@@ -13094,7 +13094,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-school-year-program-instructor-2027-san-gregorio-california/7884099633",
    "first_seen": "2026-12-15T17:08:15Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "791b34f8e7898b35": {
    "id": "791b34f8e7898b35",
@@ -13334,7 +13334,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-camps-operations-assistant-seattle-washington/7140133131",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "de27e39a0688bb4b": {
    "id": "de27e39a0688bb4b",
@@ -13349,7 +13349,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-camps-assistant-educator-seattle-washington/2954471857",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "67033f03073c1481": {
    "id": "67033f03073c1481",
@@ -13364,7 +13364,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-camps-supply-lead-seattle-washington/4833963641",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "bb64dc16922b2277": {
    "id": "bb64dc16922b2277",
@@ -13379,7 +13379,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-camps-supply-assistant-seattle-washington/8902804609",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c56a65478d56edb5": {
    "id": "c56a65478d56edb5",
@@ -13394,7 +13394,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-stewardship-coordinator--restoration-technician-greater-seattle-area-washington/7217041608",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0a81a7f9f377b019": {
    "id": "0a81a7f9f377b019",
@@ -13409,7 +13409,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-public-works-roads-engineer---civil-engineer-forks-washington/6052837658",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "3647682881d2ae9b": {
    "id": "3647682881d2ae9b",
@@ -13424,7 +13424,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-coastal-finfish-specialist-forks-wa-olympia-washington/2232827999",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "12cf62d0d1eac240": {
    "id": "12cf62d0d1eac240",
@@ -13439,7 +13439,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-biologist-pasco-washington/1293521075",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "ac2dc78afc5e33d0": {
    "id": "ac2dc78afc5e33d0",
@@ -13454,7 +13454,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-campaign-canvass-director-portland-oregon/9861893988",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "da749674410c42f1": {
    "id": "da749674410c42f1",
@@ -13469,7 +13469,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-northern-spotted-owl-surveyor-coos-bay-oregon/1461624023",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9cac424f21d3a303": {
    "id": "9cac424f21d3a303",
@@ -13484,7 +13484,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-farallon-program-volunteer-seabird-research-assistants-farallon-islands-california/3222443538",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a9122336d91cd932": {
    "id": "a9122336d91cd932",
@@ -13499,7 +13499,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-open-space-technician-la-honda-cupertino--campbell-california/5427822814",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "a05338d04aca3295": {
    "id": "a05338d04aca3295",
@@ -13514,7 +13514,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-jc-542754-sacramento-california/2772350176",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "398e008b57d308a5": {
    "id": "398e008b57d308a5",
@@ -13529,7 +13529,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-watershed-aide-vegetation-management-fairfax-california/1033727795",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0982b5593c6de35a": {
    "id": "0982b5593c6de35a",
@@ -13544,7 +13544,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-watershed-technician-livermore-california/3861320316",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "573df7727df97e31": {
    "id": "573df7727df97e31",
@@ -13559,7 +13559,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-research-technician-santa-rosa-california/8438813167",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e8806854bba6ec72": {
    "id": "e8806854bba6ec72",
@@ -13574,7 +13574,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-field-organizer-los-angeles-california/9240074638",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "6442ddc8bfd4abce": {
    "id": "6442ddc8bfd4abce",
@@ -13589,7 +13589,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-campaign-canvass-director-oakland-california/4803904689",
    "first_seen": "2026-12-16T22:05:02Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "dd28d1ae81d69f8a": {
    "id": "dd28d1ae81d69f8a",
@@ -13679,7 +13679,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-field-biologist-ii-boat-operator--crew-lead-ellensburg-washington/8761646653",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "2bf6b422bb01ce4a": {
    "id": "2bf6b422bb01ce4a",
@@ -13694,7 +13694,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildfire-mitigation-crew-lead-spokane-washington/2536682538",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c55a6eb54cbb8bf1": {
    "id": "c55a6eb54cbb8bf1",
@@ -13709,7 +13709,7 @@
    "job_type": "AmeriCorps",
    "url": "https://www.conservationjobboard.com/job-listing-young-adult-conservation-camping-crew-member---spring-2027-eugene-oregon/2345830760",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "081f640cb709a88c": {
    "id": "081f640cb709a88c",
@@ -13724,7 +13724,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-naturalist--outdoor-field-educator-for-youth-and-teens-glendora-california/4880965023",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "224af7ba72b60b42": {
    "id": "224af7ba72b60b42",
@@ -13739,7 +13739,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-agricultural-project-manager-i-santa-rosa-california/3604734121",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "4b5679193c064f53": {
    "id": "4b5679193c064f53",
@@ -13754,7 +13754,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-investigator-analyst-ii-sacramento-oakland-or-lakewood-california/9105307278",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "f615cb4606006645": {
    "id": "f615cb4606006645",
@@ -13769,7 +13769,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-public-utilities-regulatory-analyst-iv-sacramento-oakland-or-lakewood-california/4604017424",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9a9b9bc584a200bc": {
    "id": "9a9b9bc584a200bc",
@@ -13784,7 +13784,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-scientist-inspector-sacramento-california/4770046124",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "361e67bbb9547f1d": {
    "id": "361e67bbb9547f1d",
@@ -13799,7 +13799,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-jc-542922-sacramento-california/7478420577",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "735889be7896d3e9": {
    "id": "735889be7896d3e9",
@@ -13814,7 +13814,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-field-project-specialist---two-positions-northern-sierra-california/9773221546",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "b835038dad64de9a": {
    "id": "b835038dad64de9a",
@@ -13829,7 +13829,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-assistant-trail-crew-leader-southern-sierra-california/5963748779",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c0152adf079f90de": {
    "id": "c0152adf079f90de",
@@ -13844,7 +13844,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-trail-crew-member-southern-sierra-california/4576642696",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "443c6e6a9cf53bae": {
    "id": "443c6e6a9cf53bae",
@@ -13859,7 +13859,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-technician-south-lake-tahoe-california/4807119510",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "738d798c9b830108": {
    "id": "738d798c9b830108",
@@ -13874,7 +13874,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-wildlife-crew-lead-lake-tahoe-basin-management-unit-south-lake-tahoe-california/2093256709",
    "first_seen": "2026-12-17T18:51:19Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "df302bc4c59e8550": {
    "id": "df302bc4c59e8550",
@@ -14624,7 +14624,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-outdoor-environmental-education-program-instructor-eastsound-washington/4896086622",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "466d0e2ac010f236": {
    "id": "466d0e2ac010f236",
@@ -14639,7 +14639,7 @@
    "job_type": "Paid Internship",
    "url": "https://www.conservationjobboard.com/job-listing-environmental-education-intern-bellingham-washington/5272440216",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "920cb377eedbda2b": {
    "id": "920cb377eedbda2b",
@@ -14654,7 +14654,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-fisheries-technician-iii-crustacean-la-conner-washington/1482507155",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "82acaf7cc465e74a": {
    "id": "82acaf7cc465e74a",
@@ -14669,7 +14669,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-range-and-wildlife-biologist-iii-pendleton-oregon/3630196211",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "ef5b57115594471c": {
    "id": "ef5b57115594471c",
@@ -14684,7 +14684,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-data-management-special-2---oregon-alternative-gear-field-coordinator-newport-oregon/8564308387",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9e90794c9512285b": {
    "id": "9e90794c9512285b",
@@ -14699,7 +14699,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-hydrologic-technician-seasonal-plush-oregon/4562588016",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "084dfd8de21c2d86": {
    "id": "084dfd8de21c2d86",
@@ -14714,7 +14714,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-student-contractor--biological-science-technician-entry-level-experienced-corvallis-oregon/6939138243",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "0f2cd053ae30d147": {
    "id": "0f2cd053ae30d147",
@@ -14729,7 +14729,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-student-contractor--biological-science-technician-mid-level-experienced-corvallis-oregon/8412670030",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "403a316c24d99a88": {
    "id": "403a316c24d99a88",
@@ -14744,7 +14744,7 @@
    "job_type": "Unpaid",
    "url": "https://www.conservationjobboard.com/job-listing-field-volunteer-for-a-conservation-non-profit-mill-valley-california/7748026117",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "ffe80302687c4dfa": {
    "id": "ffe80302687c4dfa",
@@ -14759,7 +14759,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-naturalist-apprentice-emigrant-gap-california/3413400650",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "008c1e8eff104316": {
    "id": "008c1e8eff104316",
@@ -14774,7 +14774,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-seasonal-feild-steward-mammoth-lakes-california/7669117702",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "20457783313e6ee1": {
    "id": "20457783313e6ee1",
@@ -14789,7 +14789,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-water-resource-control-engineer-eureka-california/6305994597",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "9dba170760ead307": {
    "id": "9dba170760ead307",
@@ -14804,7 +14804,7 @@
    "job_type": "Temporary",
    "url": "https://www.conservationjobboard.com/job-listing-forestry-technician-quincy-california/4023911229",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "e8ce111cdae57092": {
    "id": "e8ce111cdae57092",
@@ -14819,7 +14819,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-california-alternative-gear-field-coordinator---data-management-specialist-2-monterey-california/5989235122",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "c7fe136d1a263b1a": {
    "id": "c7fe136d1a263b1a",
@@ -14834,7 +14834,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-director-sacramento-california/5129658867",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "df539308a83965e5": {
    "id": "df539308a83965e5",
@@ -14849,7 +14849,7 @@
    "job_type": "Permanent",
    "url": "https://www.conservationjobboard.com/job-listing-deep-canyon-facilities-manager-palm-desert-california/2749513416",
    "first_seen": "2026-12-18T18:40:37Z",
-   "last_seen": "2026-12-20T18:10:57Z"
+   "last_seen": "2026-12-21T02:47:23Z"
   },
   "553bd7e77c0445b7": {
    "id": "553bd7e77c0445b7",
